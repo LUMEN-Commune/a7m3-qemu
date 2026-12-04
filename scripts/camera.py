@@ -18,52 +18,106 @@ capture = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(capture)
 
 
+def joined_capture_record(raw):
+    """Recover a whole UART producer record appended to a kernel diagnostic."""
+    import re
+    if not raw.endswith(b'\n') or raw.endswith(b'\r\n'):
+        return None
+    if not re.match(rb'^\r?\[\s*\d+\.\d+\]\s+\S', raw):
+        return None
+    markers = list(re.finditer(rb'UI_CAPTURE_(META|PAGE|READY) ', raw))
+    if len(markers) != 1:
+        return None
+    marker = markers[0]
+    if not raw[:marker.start()].split(b']', 1)[1].strip():
+        return None
+    try:
+        data = json.loads(raw[marker.end():])
+    except (ValueError, UnicodeError):
+        return None
+    required = {b'META': ('frame','segments','width','height','fingerprint_fnv1a64'),
+                b'PAGE': ('frame','index','physical','length'),
+                b'READY': ('frame','segments')}
+    if not isinstance(data, dict) or not all(k in data for k in required[marker.group(1)]):
+        return None
+    return raw[marker.start():].decode('utf-8').strip()
+
+
 class Camera:
-    def __init__(self, closing=None):
+    def __init__(self, closing=None, gdb=False):
         self.closing = closing or threading.Event()
         self.directory = Path(tempfile.mkdtemp(prefix='a7m3-qemu-'))
         self.output = ROOT / 'output' / time.strftime('%Y%m%d-%H%M%S')
         self.output.mkdir(parents=True, exist_ok=False)
         self.endpoint = self.directory / 'qmp'
+        self.gdb_endpoint = self.directory / 'gdb'
+        debug_args = ['-gdb', f'unix:{self.gdb_endpoint},server=on,wait=off'] if gdb else []
         self.frames = queue.Queue()
         self.process = subprocess.Popen([str(ROOT / 'start-a7m3-ui.sh'), '-qmp',
-            f'unix:{self.endpoint},server=on,wait=off'], cwd=ROOT,
+            f'unix:{self.endpoint},server=on,wait=off'] + debug_args, cwd=ROOT,
             stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
             start_new_session=True)
         self.channel = None
         self.stream = None
         self.frame = 0
+        self.last_publication = None
         self.reader = threading.Thread(target=self.read_log, daemon=True)
         self.reader.start()
 
     def read_log(self):
-        meta, pages = None, []
+        publications = {}
+        incomplete = []
         try:
             with (self.output / 'serial.log').open('wb') as log:
                 for raw in self.process.stdout:
                     log.write(raw)
                     log.flush()
-                    line = raw.decode('utf-8', errors='replace')
-                    if line.lstrip().startswith('['):
-                        continue
-                    if (('input.' in line and '.error=' in line) or any(mark in line for mark in ('headless.error.', 'UNSUPPORTED', 'unsupported.prologue', 'not found (required by /usr/lib/libuiobserve.so)'))):
-                        self.frames.put(RuntimeError(line.strip()))
-                    for prefix in ('UI_CAPTURE_META ', 'UI_CAPTURE_PAGE ', 'UI_CAPTURE_READY '):
-                        if prefix not in line:
+                    line = raw.decode('utf-8', errors='replace').strip()
+                    # Only raw producer lines are records. Timestamped or
+                    # truncated kernel echoes can contain the same prefix.
+                    if not line.startswith(('UI_', 'A7M3_')):
+                        line = joined_capture_record(raw)
+                        if line is None:
                             continue
-                        item = json.loads(line.split(prefix, 1)[1])
+                    if (('input.' in line and '.error=' in line) or any(mark in line for mark in ('headless.error.', 'UNSUPPORTED', 'unsupported.prologue', 'not found (required by /usr/lib/libuiobserve.so)'))):
+                        self.frames.put(RuntimeError(line))
+                    for prefix in ('UI_CAPTURE_META ', 'UI_CAPTURE_PAGE ', 'UI_CAPTURE_READY '):
+                        if not line.startswith(prefix):
+                            continue
+                        item = json.loads(line[len(prefix):])
+                        frame = item['frame']
+                        publication = publications.setdefault(frame, {'meta': None, 'pages': {}})
                         if prefix == 'UI_CAPTURE_META ':
-                            meta, pages = item, []
+                            if publication['meta'] is not None and publication['meta'] != item:
+                                raise ValueError('conflicting native metadata')
+                            publication['meta'] = item
                         elif prefix == 'UI_CAPTURE_PAGE ':
-                            if len(pages) >= 151:
-                                raise ValueError('too many native frame segments')
-                            pages.append(item)
+                            index = item['index']
+                            if not 0 <= index < 151:
+                                raise ValueError('native frame segment index out of bounds')
+                            if index in publication['pages'] and publication['pages'][index] != item:
+                                raise ValueError('conflicting native segment')
+                            publication['pages'][index] = item
                         else:
-                            self.frames.put((meta, pages, item))
+                            meta = publication['meta']
+                            pages = [publication['pages'][i] for i in sorted(publication['pages'])]
+                            if meta is not None and len(pages) == item['segments']:
+                                capture.validate_segments(meta, pages, item)
+                                self.frames.put((meta, pages, item))
+                            else:
+                                incomplete.append({'frame': frame, 'pages_received': len(pages),
+                                                   'segments_expected': item['segments']})
+                            publications.pop(frame, None)
+                        for old in sorted(publications)[:-4]:
+                            publications.pop(old)
                         break
             self.frames.put(RuntimeError(f'QEMU output closed; see {self.output / "serial.log"}'))
         except Exception as error:
             self.frames.put(error)
+        finally:
+            (self.output/'capture-reader-report.json').write_text(json.dumps({
+                'incomplete_publications': incomplete,
+                'pending_frames': sorted(publications)}, indent=2)+'\n')
 
     def connect(self):
         if self.stream:
@@ -89,21 +143,39 @@ class Camera:
             if 'return' in reply:
                 return reply['return']
 
+    # A7M3_TOUCH_INSTRUMENTATION_V1: raw, bounded ASCII UART line for the touch-test orchestrator.
+    def rawUART(self, command):
+        if not isinstance(command, str):
+            raise TypeError('UART command must be text')
+        try:
+            data = command.encode('ascii', errors='strict')
+        except UnicodeEncodeError as error:
+            raise ValueError('UART command must be ASCII') from error
+        if not data or len(data) > 31 or b'\n' in data or b'\r' in data:
+            raise ValueError('UART command must be one non-empty line of at most 31 bytes')
+        if self.process.poll() is not None:
+            raise RuntimeError('QEMU has exited')
+        self.process.stdin.write(data + b'\n')
+        self.process.stdin.flush()
+
     def command(self, command):
-        if command not in {'menu', 'back', 'snapshot', 'enter', 'disp'}:
+        if command not in {'menu', 'back', 'snapshot', 'enter', 'disp', 'nav7', 'nav8', 'nav9', 'nava'}:
             raise ValueError('unsupported camera command')
         if self.process.poll() is not None:
             raise RuntimeError('QEMU has exited')
         self.process.stdin.write((command + '\n').encode('ascii'))
         self.process.stdin.flush()
 
-    def snapshot(self, label, timeout=180):
+    def snapshot(self, label, timeout=180, allow_unchanged=False):
         deadline = time.monotonic() + timeout
         while True:
             if self.closing.is_set():
                 raise InterruptedError('camera window closed')
             remaining = deadline - time.monotonic()
             if remaining <= 0:
+                if allow_unchanged and self.last_publication is not None:
+                    meta, pages, ready = self.last_publication
+                    break
                 raise TimeoutError(f'no native {label} frame; see {self.output / "serial.log"}')
             try:
                 value = self.frames.get(timeout=min(remaining, 1))
@@ -160,9 +232,12 @@ class Camera:
             preview.save(self.output / f'{label}.png')
             (self.output / f'{label}.rgba4444').write_bytes(data)
             evidence = dict(meta, raw_sha256=hashlib.sha256(data).hexdigest(),
-                segments=segments, label=label, png=str(self.output / f'{label}.png'))
+                segments=segments, label=label, png=str(self.output / f'{label}.png'),
+                fresh_native_presentation=meta['frame'] > self.frame,
+                capture_kind='pinned native presentation; QMP physical read and hash verified')
             (self.output / f'{label}.json').write_text(json.dumps(evidence, indent=2) + '\n')
             self.frame = meta['frame']
+            self.last_publication = (meta, pages, ready)
             return preview
         finally:
             self.call('cont')

@@ -1,0 +1,1 @@
+#define A7_PC_INSTALL_NONCE "8bb6069ce3c6510ef2bea73383caa309"

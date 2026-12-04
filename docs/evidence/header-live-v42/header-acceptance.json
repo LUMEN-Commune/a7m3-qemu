@@ -1,0 +1,137 @@
+{
+  "status": "PASS_BOUNDED_SIX_CATEGORY_HEADER_REGRESSION",
+  "case": "v42-menu-header",
+  "targets": [
+    {
+      "category": 1,
+      "source": "native-path-v1-c752e2163a3a47af939b9b1ceb358a84",
+      "menu": {
+        "category": 1,
+        "page": 14,
+        "pages": 14,
+        "rows": 3,
+        "selected_raw": 1
+      },
+      "before_mode": 2,
+      "after_mode": 0,
+      "frame": "private-run/output/20261204-001651/viewer-0035.png"
+    },
+    {
+      "category": 2,
+      "source": "native-path-v1-79406f62304f4ca48b5521a50daf8ce5",
+      "menu": {
+        "category": 2,
+        "page": 1,
+        "pages": 9,
+        "rows": 6,
+        "selected_raw": 2
+      },
+      "before_mode": 2,
+      "after_mode": 0,
+      "frame": "private-run/output/20261204-001651/viewer-0022.png"
+    },
+    {
+      "category": 3,
+      "source": "native-path-v1-a14de84025df4d1aa816f9deea9a02ce",
+      "menu": {
+        "category": 3,
+        "page": 1,
+        "pages": 3,
+        "rows": 6,
+        "selected_raw": 0
+      },
+      "before_mode": 2,
+      "after_mode": 0,
+      "frame": "private-run/output/20261204-001651/viewer-0064.png"
+    },
+    {
+      "category": 4,
+      "source": "native-path-v1-4018f34a54a048e097585d78eadd8076",
+      "menu": {
+        "category": 4,
+        "page": 1,
+        "pages": 4,
+        "rows": 6,
+        "selected_raw": 0
+      },
+      "before_mode": 2,
+      "after_mode": 0,
+      "frame": "private-run/output/20261204-001651/viewer-0072.png"
+    },
+    {
+      "category": 5,
+      "source": "native-path-v1-3deaad4e37294534b72521f5ba13fa74",
+      "menu": {
+        "category": 5,
+        "page": 1,
+        "pages": 7,
+        "rows": 6,
+        "selected_raw": 0
+      },
+      "before_mode": 2,
+      "after_mode": 0,
+      "frame": "private-run/output/20261204-001651/viewer-0080.png"
+    },
+    {
+      "category": 6,
+      "source": "native-path-v1-8334f9aca03f4b478531844d2537577e",
+      "menu": {
+        "category": 6,
+        "page": 1,
+        "pages": 1,
+        "rows": 5,
+        "selected_raw": 0
+      },
+      "before_mode": 2,
+      "after_mode": 0,
+      "frame": "private-run/output/20261204-001651/viewer-0088.png"
+    }
+  ],
+  "negative_contacts": 3,
+  "contacts": 22,
+  "native": {
+    "tid": 194,
+    "pid": 146,
+    "phase": 3,
+    "error": 0,
+    "verified_stock": 15,
+    "verified_new": 7,
+    "slot_writes": 20,
+    "input_writes": 3,
+    "enabled": 1,
+    "text_writes": 0,
+    "failed_index": 4294967295,
+    "stock_base": [
+      103432192,
+      274509824,
+      644579328,
+      162500608
+    ],
+    "stock_move": 22,
+    "stock_press": 22,
+    "stock_release": 22,
+    "owned_press": 0,
+    "owned_move": 0,
+    "owned_release": 0,
+    "owned_cancel": 0,
+    "refused_stale": 0,
+    "refused_foreign": 0,
+    "capture_active": 0,
+    "owner_tid": 0
+  },
+  "closed_pids": [
+    2922106,
+    2922105,
+    2922104
+  ],
+  "replacement_list_resumed": true,
+  "retained_test_plan_mismatches": [
+    "C1 backward tab ended page14: AntiFlicker opened instead of planned FileFormat",
+    "Beep uses dedicated screen, not internal family2 popup"
+  ],
+  "unresolved": [
+    "Post-menu original Fn key emitted but no Fn view observed; separate read-only audit",
+    "MENU15 foreground modal defect reproduced separately; MENU16 not live-tested"
+  ],
+  "physical_acceptance": false
+}

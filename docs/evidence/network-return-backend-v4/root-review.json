@@ -1,0 +1,9 @@
+{
+  "result": "PASS_OFFLINE_PC_FIXTURE_REVIEW",
+  "only_expression_changed": "p[8]!=1 -> p[8]>1",
+  "original_instruction_and_literal_check": true,
+  "host_test": "PASS original mode0 and retained mode1, strict header/capacity/mode2 negatives",
+  "service_sha256": "3b7e9851cd00847003b5a8eba4993f44b1c19a6ab5006cebf5c22636763a1088",
+  "fn_fix_proven": false,
+  "camera_tested": false
+}

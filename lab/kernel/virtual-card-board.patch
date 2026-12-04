@@ -1,0 +1,59 @@
+--- a/arch/arm/mach-cxd900x0/cxd900x0.c
++++ b/arch/arm/mach-cxd900x0/cxd900x0.c
+@@ -31,6 +31,7 @@
+ #include <linux/dma-mapping.h>
+ #include <linux/platform_device.h>
+ #include <linux/amba/bus.h>
++#include <linux/amba/mmci.h>
+ #include <mach/hardware.h>
+ #include <asm/irq.h>
+ #include <asm/mach/arch.h>
+@@ -264,16 +265,25 @@
+ 	.irq = { IRQ_UART3, },
+ };
+ 
++/* Explicit PC PL181 model, separate from physical camera firmware. */
++static struct mmci_platform_data a7_pc_mmci_data = {
++    .f_max = 24000000,
++    .ocr_mask = MMC_VDD_32_33 | MMC_VDD_33_34,
++    .gpio_wp = -1,
++    .gpio_cd = -1,
++};
++
+ static struct amba_device mmci_device = {
+ 	.dev = {
+ 		.init_name = "mmci",
++		.platform_data = &a7_pc_mmci_data,
+ 	},
+ 	.res = {
+ 		.start = 0xf1005000,
+ 		.end   = 0xf1005fff,
+ 		.flags = IORESOURCE_MEM,
+ 	},
+-	.irq = { 41 },
++	.irq = { 41, 42 },
+ };
+ 
+ static struct amba_device *uart_devs[] __initdata = {
+--- a/arch/arm/mach-cxd900x0/clock.c
++++ b/arch/arm/mach-cxd900x0/clock.c
+@@ -153,7 +153,19 @@
+ 	/*----------------------------------------------*/
+ };
+ 
++/* PL181 is clocked functionally by the local QEMU model. */
++static int a7_pc_mmci_enable(struct clk *clk, int enable)
++{
++    return 0;
++}
++static struct clk a7_pc_mmci_clk = {
++    .name = "A7_PC_MMCICLK",
++    .rate = 48000000,
++    .enable = a7_pc_mmci_enable,
++};
++
+ static struct clk_lookup lookups[] = {
++	{ .dev_id = "mmci", .clk = &a7_pc_mmci_clk },
+ 	{	/* UART0 */
+ 		.dev_id		= "uart0",
+ 		.clk		= &uart_clk[0],

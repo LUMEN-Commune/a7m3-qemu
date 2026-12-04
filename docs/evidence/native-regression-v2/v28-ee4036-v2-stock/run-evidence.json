@@ -1,0 +1,43 @@
+{
+  "archive_sha256": "21baf85843136e494744726de1c1112f72ad1e38c7f89acbb843d7ba67793284",
+  "run": "/project/output/20261203-202523",
+  "qemu_pid": 12991,
+  "viewer_pid": 12990,
+  "bounded_commands": 55,
+  "accepted_ee4036_ordinals": {
+    "61": "00020000",
+    "66": "00020100",
+    "71": "00020100",
+    "75": "00020100",
+    "82": "00020101",
+    "84": "00020100",
+    "86": "00020100",
+    "90": "00020100"
+  },
+  "matched_12_byte_replies": [
+    61,
+    66,
+    71,
+    75,
+    82,
+    84,
+    86,
+    90
+  ],
+  "last_virtual_lock_mask": "00000000",
+  "visually_reviewed_radio_frames": {
+    "jpeg_quality_2": 19,
+    "jpeg_quality_1": 24,
+    "file_format_1_first": 38,
+    "file_format_2_first": 46,
+    "raw_compression_1": 59,
+    "raw_compression_0": 67,
+    "file_format_1_repeat": 79,
+    "file_format_2_repeat": 86,
+    "final_raw_0": 92,
+    "final_jpeg_quality_1": 97,
+    "shooting_after_back": 101
+  },
+  "supervisor_returncode": 0,
+  "limitation": "Synthetic PC service; viewer frames were visually reviewed separately."
+}

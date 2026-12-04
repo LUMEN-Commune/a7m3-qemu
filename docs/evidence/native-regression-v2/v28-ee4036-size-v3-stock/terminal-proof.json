@@ -1,0 +1,156 @@
+{
+  "status": "PASS",
+  "pid": 979148,
+  "run": "/project/output/20261203-220438",
+  "archive_sha256": "140c83e55ed2d41c21fd6a76d1c1219567059425b97617cbb0e4c1f834a116f2",
+  "commands": [
+    {
+      "command": "menu",
+      "source": "native-path-v1-69c10e3104f947fcb01b535306f950d3"
+    },
+    {
+      "command": "nav8",
+      "source": "native-path-v1-fd1d114b00fe4a19989dba440c1e6e7d"
+    },
+    {
+      "command": "nav8",
+      "source": "native-path-v1-96e1087042cb4d4793eb2b57b7b2e26c"
+    },
+    {
+      "command": "nav8",
+      "source": "native-path-v1-2076fec146324391b0b5afd2a1f0b3a1"
+    },
+    {
+      "command": "enter",
+      "source": "native-path-v1-6d30b1b5ad80431ab29ebc2ce43ae35f"
+    },
+    {
+      "command": "nav8",
+      "source": "native-path-v1-6d3bf713b03b4134b50c36bcec6bec0e"
+    },
+    {
+      "command": "enter",
+      "source": "native-path-v1-21d3dfce4bb645acb02822be2bf05154"
+    },
+    {
+      "command": "enter",
+      "source": "native-path-v1-02e0054bb8dc49969381e30f41a9ee48"
+    },
+    {
+      "command": "nav7",
+      "source": "native-path-v1-7f06ff78e5dc4b8e8d4038e59aa7a073"
+    },
+    {
+      "command": "enter",
+      "source": "native-path-v1-abd73ba067d24531b900ae27205fd114"
+    },
+    {
+      "command": "enter",
+      "source": "native-path-v1-6560bbe2577943df81cc04294f29e875"
+    },
+    {
+      "command": "back",
+      "source": "native-path-v1-acb6a8540a6444a48d370b79948a2987"
+    },
+    {
+      "command": "back",
+      "source": "native-path-v1-8e91e9b014b24bb9933cd056fa082c6f"
+    },
+    {
+      "command": "quit",
+      "source": "native-path-v1-051549d17aac489fa6c6a5e3f4a7f961"
+    }
+  ],
+  "no_warm_install_touch": true,
+  "visual_review": {
+    "menu_opened": {
+      "path": "private-run/output/20261203-220438/viewer-0002.png",
+      "sha256": "09210735462079c06faad1a0973f04207dc87542efd624769c2c1b5cf275eddc",
+      "native_frame": 192
+    },
+    "l_before": {
+      "path": "private-run/output/20261203-220438/viewer-0007.png",
+      "sha256": "e0eb6fac5a022edc3d3ea241cfd04c8e0fd2a6d3b0dd3189e2195d52ce166bad",
+      "native_frame": 214
+    },
+    "m_focus_l_selected": {
+      "path": "private-run/output/20261203-220438/viewer-0009.png",
+      "sha256": "d29330794871fc546b53acf9ca0eaff30f20dbedc49f7af83ebdb0c0721574a2",
+      "native_frame": 215
+    },
+    "m_menu": {
+      "path": "private-run/output/20261203-220438/viewer-0010.png",
+      "sha256": "dd81876645ae18e19cd9cafd53138b04e6ff34c984953f9b9b4b772c97398ae0",
+      "native_frame": 219
+    },
+    "m_reopened": {
+      "path": "private-run/output/20261203-220438/viewer-0011.png",
+      "sha256": "ee05ce950c1d8de458da2efa716ca2469b099f040b25331a87ae58daa94ea722",
+      "native_frame": 223
+    },
+    "l_focus_m_selected": {
+      "path": "private-run/output/20261203-220438/viewer-0012.png",
+      "sha256": "7299e7f720696512da6366747714da4862f2ed0d694af7b3a22e0d77b9fda683",
+      "native_frame": 224
+    },
+    "l_menu": {
+      "path": "private-run/output/20261203-220438/viewer-0013.png",
+      "sha256": "512b298d5af2da90832867468ee8d62200fd2d5f03fbd378fe6b03f79fe73493",
+      "native_frame": 227
+    },
+    "l_reopened": {
+      "path": "private-run/output/20261203-220438/viewer-0014.png",
+      "sha256": "e0eb6fac5a022edc3d3ea241cfd04c8e0fd2a6d3b0dd3189e2195d52ce166bad",
+      "native_frame": 231
+    },
+    "shooting_restored": {
+      "path": "private-run/output/20261203-220438/viewer-0018.png",
+      "sha256": "4ec7c3d57e217773b5c5e218f4207eebc9e6048ef2be421e3796cf8546c201e0",
+      "native_frame": 238
+    }
+  },
+  "wire": {
+    "confirm-m": {
+      "source": "native-path-v1-21d3dfce4bb645acb02822be2bf05154",
+      "ordinal": 61,
+      "request_hex": "05003640d8000080010201000000000000000000",
+      "body": "01020100",
+      "reply_bytes": 12
+    },
+    "confirm-l": {
+      "source": "native-path-v1-abd73ba067d24531b900ae27205fd114",
+      "ordinal": 69,
+      "request_hex": "05003640ee000080000201000000000000000000",
+      "body": "00020100",
+      "reply_bytes": 12
+    }
+  },
+  "last_virtual_lock_mask": "00000000",
+  "viewer": {
+    "scope": "PC synthetic backends, original native framebuffer; no camera transport",
+    "state": "closed",
+    "kernel_vmlinux": "/project/work/capture-id-test-144/pc-kernel/vmlinux",
+    "output": "/project/output/20261203-220438",
+    "gdb_endpoint": "/tmp/a7m3-qemu-jme_mhin/gdb",
+    "qemu_pid": 979148,
+    "error": "InterruptedError('camera window closed')"
+  },
+  "shutdown": {
+    "qemu_exit_code": 0,
+    "process_exited": true,
+    "shutdown": "QMP quit or previously exited process"
+  },
+  "supervisor": {
+    "viewer_pid": 979147,
+    "monotonic": 119765.260742161,
+    "limit_seconds": 7200,
+    "archive_sha256": "140c83e55ed2d41c21fd6a76d1c1219567059425b97617cbb0e4c1f834a116f2",
+    "returncode": 0,
+    "finished_monotonic": 119989.918073044
+  },
+  "absent_pids": [
+    979146,
+    979147,
+    979148
+  ]
+}

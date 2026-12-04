@@ -1,0 +1,91 @@
+{
+  "status": "PASS_RUNTIME48_PARTIAL_RESTORED_AND_CLOSED",
+  "pin": {
+    "pid": 2352650,
+    "run": "/project/output/20261204-130112",
+    "archive_sha256": "10dadf1ac6785e6f590efd2849cbaf9b15e871dae42048d91a95a28a9330fc75"
+  },
+  "acknowledged_inputs": [
+    {
+      "label": "focus-date-time",
+      "command": "nav8",
+      "source": "native-path-v1-b32e547f0e4945ff86ac350f30852878"
+    },
+    {
+      "label": "gap",
+      "command": "tap 465 450",
+      "source": "native-path-v1-5e8c8fe5b71e480997d1237db664e6fb"
+    },
+    {
+      "label": "open-editor",
+      "command": "enter",
+      "source": "native-path-v1-149cd4f050bb4fc8b34edcffe57c5a26"
+    },
+    {
+      "label": "open-parent",
+      "command": "enter",
+      "source": "native-path-v1-0ac81b92e07345038ccfca56b44864e0"
+    },
+    {
+      "label": "outside-edge",
+      "command": "tap 381 450",
+      "source": "native-path-v1-9dc0871372e148f2b9398e727f16c6e4"
+    },
+    {
+      "label": "restore-back-date",
+      "command": "back",
+      "source": "native-path-v1-17910cdfe12247ddadf1f3e15b4ed994"
+    },
+    {
+      "label": "restore-back-editor",
+      "command": "back",
+      "source": "native-path-v1-774eabbcea59470ebda1a8a3997b29ee"
+    },
+    {
+      "label": "restore-back-menu",
+      "command": "back",
+      "source": "native-path-v1-ed18b1451c5645fbab8737f572218188"
+    },
+    {
+      "label": "setup-header",
+      "command": "tap 405 35",
+      "source": "native-path-v1-3d70a79631264d1fa8abee3c3dd88cd5"
+    },
+    {
+      "label": "setup5",
+      "command": "nava",
+      "source": "native-path-v1-19b951c020de4fe593ab5122fed4433a"
+    },
+    {
+      "label": "setup6",
+      "command": "nava",
+      "source": "native-path-v1-dd7a49db275e4f3b9a92406fa22908d0"
+    }
+  ],
+  "verified_footer_probes": [
+    "gap",
+    "outside-edge"
+  ],
+  "unexecuted": [
+    "cross-action drag",
+    "calendar field edits",
+    "Confirm touch",
+    "Cancel touch",
+    "saved-date retention",
+    "Fn regression",
+    "PP"
+  ],
+  "independent_frame_check": {
+    "path": "private-run/output/20261204-130112/viewer-0177.png",
+    "sha256": "60b846ad27520007604bebad1eac68306605aae1c1febc20553c4e5eb7fc37a6"
+  },
+  "restored_date_evidence_sha256": "c9d668babf4938fb713b04220b1db8aeb9e9896c69b8dc434b1459aa8923e70c",
+  "terminal_sha256": "48230607d13881fb992117af859b972aff826dc9498532f50ffd0cc391f8e4e2",
+  "terminal_artifacts_verified": 4,
+  "verified_absent_process_ids": [
+    2352648,
+    2352649,
+    2352650
+  ],
+  "physical_camera_used": false
+}

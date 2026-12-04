@@ -1,0 +1,707 @@
+{
+  "schema": 1,
+  "description": "Public source-only laboratory snapshot; see docs/LAB-BUILD.md for missing inputs.",
+  "generated": "2026-12-04",
+  "files": [
+    {
+      "path": "lab/kernel/virtual-card-board.patch",
+      "source": "generated Linux MMCI/SD patch",
+      "sha256": "1071b5315d56091aab282ac12f13c705038f98328ada9b312e2c75d2d4ac6c50"
+    },
+    {
+      "path": "lab/observer-v48/a7m3-menu-receiver-status.h",
+      "source": "v48 staged observer source",
+      "sha256": "b32f4e9d0d7f9b8a8306a9c7e714ad4d1177e27af07e1061167632fdb7a08a48"
+    },
+    {
+      "path": "lab/observer-v48/a7native_abi.h",
+      "source": "v48 staged observer source",
+      "sha256": "52faca114f7b6eead9e96432897c4bdcbab448716443ab0de9c33a53c2270d9a"
+    },
+    {
+      "path": "lab/observer-v48/detail_poll_bridge.h",
+      "source": "v48 staged observer source",
+      "sha256": "1838116be6304fefc4f5d4c39d1bf9eab63d8f599c540d6b4539727f9dc091c0"
+    },
+    {
+      "path": "lab/observer-v48/fnq_receiver_status.h",
+      "source": "v48 staged observer source",
+      "sha256": "6bed6dd629c3235bebccaee191b5ceea3af503bd0d9ef2e1933477b42be87cf6"
+    },
+    {
+      "path": "lab/observer-v48/fntrace_v10.h",
+      "source": "v48 staged observer source",
+      "sha256": "9ac72c5c2187ad4bd4768ed21ffc148b7bfc1fd8af328eff49d7c3bb9eebeb25"
+    },
+    {
+      "path": "lab/observer-v48/menu_receiver_status.h",
+      "source": "v48 staged observer source",
+      "sha256": "4f6c95543420eaebaaabceda65d3d392c1f9ca55e5fe7f423f71ecd283fe99bd"
+    },
+    {
+      "path": "lab/observer-v48/menu_refresh_bridge.h",
+      "source": "v48 staged observer source",
+      "sha256": "3cf8d5b94d74ad0b01c8b0b77c73f8f7d44d5422617198f14ab2c21a4c1c4c0e"
+    },
+    {
+      "path": "lab/observer-v48/native_detail_input.h",
+      "source": "v48 staged observer source",
+      "sha256": "28ea75b058f443de6ca0f206640fabfff16bbf2f63cc85b3fdd7ffd7a2f0dc8e"
+    },
+    {
+      "path": "lab/observer-v48/owner_binding.h",
+      "source": "v48 staged observer source",
+      "sha256": "168f4d82f3c70528ec3a2e880b76aff8f0156c51d0a1427fcece96df9533bf25"
+    },
+    {
+      "path": "lab/observer-v48/pc-carrier-identity.h",
+      "source": "v48 staged observer source",
+      "sha256": "38c1180ceda4b69f2c761dae6779f801508b14166ed3bce80812474d31e00add"
+    },
+    {
+      "path": "lab/observer-v48/pc-native-runtime.h",
+      "source": "v48 staged observer source",
+      "sha256": "3e8c41c550e0fadcf5cab1f2455e6152599e082678b36d862ce0f604f83c9c49"
+    },
+    {
+      "path": "lab/observer-v48/pc-telemetry.h",
+      "source": "v48 staged observer source",
+      "sha256": "7e7f18e5c42468bd1f435aafc03b893b1798867cb1ddba5e02a7731962c7abcc"
+    },
+    {
+      "path": "lab/observer-v48/telemetry_v9.h",
+      "source": "v48 staged observer source",
+      "sha256": "8f5260f3173eaa0c2021e21b20ac8f2fb04d7990fec0feab1bd772885ccc8ec2"
+    },
+    {
+      "path": "lab/observer-v48/ui-dial-input.h",
+      "source": "v48 staged observer source",
+      "sha256": "525387a0aa3ebf49d519ecd380562c920d69268dc33838ed7ac306155b29e39a"
+    },
+    {
+      "path": "lab/observer-v48/ui-dmp-address.h",
+      "source": "v48 staged observer source",
+      "sha256": "3943ffce01a06f3f5758e63c673d29ac59fa9c4399876cfae9a671639a45762e"
+    },
+    {
+      "path": "lab/observer-v48/ui-draw-probe.h",
+      "source": "v48 staged observer source",
+      "sha256": "9028d8299cebc61f826f2c06c4de7c96cb527ddc06a1a8a2d6a065d3a573cb48"
+    },
+    {
+      "path": "lab/observer-v48/ui-fn-native-input.h",
+      "source": "v48 staged observer source",
+      "sha256": "3ff1479750f4da5ef9f6af8f927975d656335aaf4091223237bdfe11bbe689c4"
+    },
+    {
+      "path": "lab/observer-v48/ui-fn-open.h",
+      "source": "v48 staged observer source",
+      "sha256": "6f0ae5434a71c00fec22cadb700bac54a199cf851139b6258c5799c4ae558507"
+    },
+    {
+      "path": "lab/observer-v48/ui-font-probe.h",
+      "source": "v48 staged observer source",
+      "sha256": "5889986a0eace95e2e92a9a567c38ebe5dc171af27f0560293c710d9a20e7c07"
+    },
+    {
+      "path": "lab/observer-v48/ui-gemini-backend.h",
+      "source": "v48 staged observer source",
+      "sha256": "626580d8ed60002272f312f7a9823d620d34453129feb515bc34a2799972bbeb"
+    },
+    {
+      "path": "lab/observer-v48/ui-gemini-raster.h",
+      "source": "v48 staged observer source",
+      "sha256": "75048c7942c77f56918d3c8884e52a4d404a13270b9cf96caad9b959a6c2e230"
+    },
+    {
+      "path": "lab/observer-v48/ui-headless.h",
+      "source": "v48 staged observer source",
+      "sha256": "6851e1d2ac497b22d552612e9845f0bf093d3976beef0dc43ffdd95459b3feaa"
+    },
+    {
+      "path": "lab/observer-v48/ui-image-decode.h",
+      "source": "v48 staged observer source",
+      "sha256": "9c5c228efeef7c419e49cd064eef478fffbaf06121c06699271f2bb416bff990"
+    },
+    {
+      "path": "lab/observer-v48/ui-input-command.h",
+      "source": "v48 staged observer source",
+      "sha256": "2e919ec2ed040754e7cf0a674608a6113acf98965707c993731bca40945358dc"
+    },
+    {
+      "path": "lab/observer-v48/ui-lz77.h",
+      "source": "v48 staged observer source",
+      "sha256": "434c6d5a3a07c36879873217273518638586408bbcb0838027cd6e3dd8b397bd"
+    },
+    {
+      "path": "lab/observer-v48/ui-menu-layout-observation.h",
+      "source": "v48 staged observer source",
+      "sha256": "2ba8a57fcc5b4ebc7c5019d0be858e8ebd9768b6c395a321663f2cf072613869"
+    },
+    {
+      "path": "lab/observer-v48/ui-mode-input.h",
+      "source": "v48 staged observer source",
+      "sha256": "133b5df60b5f568fe826db93cc8d6d33a21b4b771bb5258f175fce688d7d2616"
+    },
+    {
+      "path": "lab/observer-v48/ui-observe.c",
+      "source": "v48 staged observer source",
+      "sha256": "678c7e7d4e198f0bc8a69f3727cf6d0dbc25895699b4564395f0ff8912bd7035"
+    },
+    {
+      "path": "lab/observer-v48/ui-pointer-mode-experiment.h",
+      "source": "v48 staged observer source",
+      "sha256": "960787a3c8721edceb643e7a35f915b5993d2dcd1c83551df173479c93231183"
+    },
+    {
+      "path": "lab/observer-v48/ui-present.h",
+      "source": "v48 staged observer source",
+      "sha256": "995c986daca943adbf6cf1df1b084b7c57125071ab8a7d5602c38df35382bd55"
+    },
+    {
+      "path": "lab/observer-v48/ui-preview-compositor.h",
+      "source": "v48 staged observer source",
+      "sha256": "fe2d4323a29e1ee0e7bf71494eaeb4aa46313864c61ea6ffecdb5950df447c69"
+    },
+    {
+      "path": "lab/observer-v48/ui-raster.h",
+      "source": "v48 staged observer source",
+      "sha256": "9161d622d1c0301111f56bfe7a53ffd6e8945252acff1b2bdb58008679c41aa0"
+    },
+    {
+      "path": "lab/observer-v48/ui-slow-clear.h",
+      "source": "v48 staged observer source",
+      "sha256": "6a7ce5dee0e9bc1bca8c58d31fb36647bd0395f7bbd1ccc4a1b94c8095fa7e44"
+    },
+    {
+      "path": "lab/observer-v48/ui-touch-instrument.h",
+      "source": "v48 staged observer source",
+      "sha256": "ac82d31e33e58b6853ab4f7dedd64224d494b66dd2a2cbebf19d331431510d4f"
+    },
+    {
+      "path": "lab/runtime/camera_test_backend.py",
+      "source": "v48 staged backend",
+      "sha256": "fc921c4254ce44413633a4888ccd366dafd40df1d1de528a16b7ad4a96abbeaa"
+    },
+    {
+      "path": "lab/runtime/run_guest.py",
+      "source": "v48 staged guest runner",
+      "sha256": "7628ffc80d9ad421a9c3eff1e8ed31c0fda98875b740d07921ccee0aa6859f3b"
+    },
+    {
+      "path": "lab/runtime/viewer.py",
+      "source": "v48 staged viewer",
+      "sha256": "640898e8d1e4f93262c20960d0d61e9558e54e53b3daa031c1240dba2d8ca3d4"
+    },
+    {
+      "path": "lab/storage-backend/build_virtual_card_backend.py",
+      "source": "test-backend source script",
+      "sha256": "8bf0590d9fc01fa19b8f17358c3d34600fedfcb70220e896c3a7f636889983d8"
+    },
+    {
+      "path": "lab/storage-backend/build_virtual_card_kernel.py",
+      "source": "test-backend source script",
+      "sha256": "5090b1d3e5596debf6d3954efa019939f5e4c12d11f6128bbe7b9121073b5f8f"
+    },
+    {
+      "path": "lab/storage-backend/camera_pin_getpin_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "18e87402bfc93b1c3d51131085a17cdb33a7b71b8126d8c4d463f44c3e369eb4"
+    },
+    {
+      "path": "lab/storage-backend/camera_pin_test_service.c",
+      "source": "test-backend authored C/H",
+      "sha256": "299f00e7da1e7297300478f33c54fe1e3bac4cd3ff1d8c1006c5237b511ef79f"
+    },
+    {
+      "path": "lab/storage-backend/camera_test_backend.py",
+      "source": "test-backend source script",
+      "sha256": "fc921c4254ce44413633a4888ccd366dafd40df1d1de528a16b7ad4a96abbeaa"
+    },
+    {
+      "path": "lab/storage-backend/capture_id_protocol.h",
+      "source": "test-backend authored C/H",
+      "sha256": "9c91bdb396db0a4d2adb5a346743fde03f64332ece847183fb19f4d13fb56592"
+    },
+    {
+      "path": "lab/storage-backend/capture_id_service.c",
+      "source": "test-backend authored C/H",
+      "sha256": "eb5723dd24b366659c4ae1f4fee7a8a948f396834459ab707dff08c5b65dc2f8"
+    },
+    {
+      "path": "lab/storage-backend/check_camera_pin_getpin.c",
+      "source": "test-backend authored C/H",
+      "sha256": "914dc688e47bd9e7ba441afd2149b828a61a9be3938fe80b38f57f7bb716d802"
+    },
+    {
+      "path": "lab/storage-backend/check_capture_id_protocol.c",
+      "source": "test-backend authored C/H",
+      "sha256": "b6633fc78dcd97114189076263564905eb98c52220704a4e4a8baea2e7aa0eea"
+    },
+    {
+      "path": "lab/storage-backend/check_ee_fixture.c",
+      "source": "test-backend authored C/H",
+      "sha256": "458989f7ec5084b38c20e8748321de574c5b584392c30877937e7093c96ac9bc"
+    },
+    {
+      "path": "lab/storage-backend/check_ee302a.c",
+      "source": "test-backend authored C/H",
+      "sha256": "7fbc152b5cf2eb0315e6fd7a20e86886689fe8a57ffb06f45b975d38a69e0fb5"
+    },
+    {
+      "path": "lab/storage-backend/check_ee3036.c",
+      "source": "test-backend authored C/H",
+      "sha256": "28916b82ae2921c213feda0b661be577ad2fbd54c277859890eebed134ecf805"
+    },
+    {
+      "path": "lab/storage-backend/check_ee4000.c",
+      "source": "test-backend authored C/H",
+      "sha256": "7be20ce95520da12080575451aeaad717b58dda225019b678ff664796df5436b"
+    },
+    {
+      "path": "lab/storage-backend/check_ee401b.c",
+      "source": "test-backend authored C/H",
+      "sha256": "b45013fabd141d170ec8d472af052f3bdd1549f70e1644970080a27bb234b708"
+    },
+    {
+      "path": "lab/storage-backend/check_ee4029.c",
+      "source": "test-backend authored C/H",
+      "sha256": "3050f5700222c6ee841ee7d53193becbffa7bfbd55e0955e2b07f05d7f672c93"
+    },
+    {
+      "path": "lab/storage-backend/check_ee4036.c",
+      "source": "test-backend authored C/H",
+      "sha256": "90eba9ee00a95aedee46d85a449e3ba72c2c2eb3212670f3fb64f79c5b6a5959"
+    },
+    {
+      "path": "lab/storage-backend/check_ee4067.c",
+      "source": "test-backend authored C/H",
+      "sha256": "30a1451837ea502868d0ad2b46b0e231463392f6479b42c31352673439f3aa2e"
+    },
+    {
+      "path": "lab/storage-backend/check_ee4090.c",
+      "source": "test-backend authored C/H",
+      "sha256": "7e5d0f3daa94eb0941a636b41542573c14c04b516732d37002a4454bc12ce3be"
+    },
+    {
+      "path": "lab/storage-backend/check_ee40cc.c",
+      "source": "test-backend authored C/H",
+      "sha256": "adbff27a4b87c12cc361aed95cd7764277320a5bb0eff7898f9ca3f953f709c2"
+    },
+    {
+      "path": "lab/storage-backend/check_ee40f6.c",
+      "source": "test-backend authored C/H",
+      "sha256": "bb6cec423eaae1eb1b7d3ff89c0a7eea6edd55764894c9cc3d6d6309fe080ebb"
+    },
+    {
+      "path": "lab/storage-backend/check_effect_getpin.c",
+      "source": "test-backend authored C/H",
+      "sha256": "5b779a8f36066bb9ad4adab6dc803102320beb60d3b4f77e123a94731ee1f4f5"
+    },
+    {
+      "path": "lab/storage-backend/check_mcmnd_fixture.c",
+      "source": "test-backend authored C/H",
+      "sha256": "25cdb04f91ca57511f57de9f267fe7c8c762b899d11d75ae92ee871b14018f56"
+    },
+    {
+      "path": "lab/storage-backend/check_native_pin_contract.c",
+      "source": "test-backend authored C/H",
+      "sha256": "4223140ee253df223e8dfcca0887fe16f0bb8d22f6d22c00dcbe2badcb5c426a"
+    },
+    {
+      "path": "lab/storage-backend/check_protocol.c",
+      "source": "test-backend authored C/H",
+      "sha256": "d9469f2772b94f91b3d395229ccb2f4826946e2a60383ba10a1f562c02a45293"
+    },
+    {
+      "path": "lab/storage-backend/check_release4049.c",
+      "source": "test-backend authored C/H",
+      "sha256": "5b68ff1e6f42bb30294106bfc418200d052077cdb01b9307cb32a6c22acde8c6"
+    },
+    {
+      "path": "lab/storage-backend/check_release9.c",
+      "source": "test-backend authored C/H",
+      "sha256": "9f71f124b774e16e527fcbabfdc54720e7dd49b009c1375bcae34f2b5c2cc10d"
+    },
+    {
+      "path": "lab/storage-backend/check_sd_block.c",
+      "source": "test-backend authored C/H",
+      "sha256": "cd394a0d3ccf1c530dadaf2d997061cda7fb30c751bb91cd6ffa82dbae287017"
+    },
+    {
+      "path": "lab/storage-backend/check_sd_file_io.c",
+      "source": "test-backend authored C/H",
+      "sha256": "c0c01e390b7b6c1e5410d4ffb45a42e802e577c6d95752b7ff20e3e5a13717ed"
+    },
+    {
+      "path": "lab/storage-backend/check_sd_info.c",
+      "source": "test-backend authored C/H",
+      "sha256": "a22e3aa4e43d605bea31328758619cfdaf6c58f8b30275718bc4efc8dbd56cc9"
+    },
+    {
+      "path": "lab/storage-backend/check_spinal_native.c",
+      "source": "test-backend authored C/H",
+      "sha256": "2b15570188cbe2bf54f82bc42aa672e92347ba7b731b2b99e9d64e18e1f939de"
+    },
+    {
+      "path": "lab/storage-backend/check_spinal404a_error.c",
+      "source": "test-backend authored C/H",
+      "sha256": "923767609a731dbce0194bdffde8ed3112d347dc5cd835c9c960eeebd0991cf2"
+    },
+    {
+      "path": "lab/storage-backend/check_storage_control.c",
+      "source": "test-backend authored C/H",
+      "sha256": "440035b21e79816f9c51609733d5f3c85dc274719ecd2b9a5e946f2a7e15f6b2"
+    },
+    {
+      "path": "lab/storage-backend/check_tcub_format3.c",
+      "source": "test-backend authored C/H",
+      "sha256": "1769f2e1c9caad12c03d232bf4436a083716f9632ac0b2a039a9a65d038615db"
+    },
+    {
+      "path": "lab/storage-backend/check_tcub_getpin.c",
+      "source": "test-backend authored C/H",
+      "sha256": "63cf1346af0e2e11ce62a581704fdee71a217dbeb6358766dcdd7b80cd02a6e2"
+    },
+    {
+      "path": "lab/storage-backend/check_upm_boot_contract.c",
+      "source": "test-backend authored C/H",
+      "sha256": "01a87b2c5af2df888b1e4deee37f8197c883f5beb12c02b4d3da5cfd15abab37"
+    },
+    {
+      "path": "lab/storage-backend/create_virtual_card.py",
+      "source": "test-backend source script",
+      "sha256": "f9b74386e0bd63e3b2b63e443c264e1ddae5ae2eb0f23bfe94b19dc5b271a021"
+    },
+    {
+      "path": "lab/storage-backend/dmm_request_probe.c",
+      "source": "test-backend authored C/H",
+      "sha256": "6c7322e68750d391e2119cb116296be41f15a91e853f99aab96291eb03baba86"
+    },
+    {
+      "path": "lab/storage-backend/dual-sd-aliases.sh",
+      "source": "test-backend source script",
+      "sha256": "d7e0017ee7e63b791ff39443e9a722a24ba73266f2108c3e23d2910bcd947a43"
+    },
+    {
+      "path": "lab/storage-backend/ee_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "0d343b1a1716eb40ea6aa0f5dea3726278e518994c07ba07268075f971f16328"
+    },
+    {
+      "path": "lab/storage-backend/ee_test_service.c",
+      "source": "test-backend authored C/H",
+      "sha256": "d341fcb0d960a1f2edff73b63747d28f1ca7d4450296e505fa4bb972f1a863ac"
+    },
+    {
+      "path": "lab/storage-backend/ee302a_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "18f0757f190478bffdb94596f3588f110452809fcf176328779468f0e1b1ddea"
+    },
+    {
+      "path": "lab/storage-backend/ee3036_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "15dd01782321c550c1598c2e0fcc670f8367d0913fca85137e4309401507c03d"
+    },
+    {
+      "path": "lab/storage-backend/ee4000_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "2c84d2c84d24b072ea8143097898ad21c8af5df0e4a2809156cac9b99751b498"
+    },
+    {
+      "path": "lab/storage-backend/ee401b_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "4cce2e02723d2dae20d9f7738e45bfc14c951e5014d5c63090e0ac2ebcc5beb4"
+    },
+    {
+      "path": "lab/storage-backend/ee4029_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "3564124158d28a540bdf1ee0f96120efda7ffe83c24839fea5faf4395a9c0ae3"
+    },
+    {
+      "path": "lab/storage-backend/ee4036_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "c4ed9ebb39a49ef6f2926eb2aad9ccbf14d97e9925d3b2dbf2b106fe2f0b2bf1"
+    },
+    {
+      "path": "lab/storage-backend/ee4067_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "bc959e4973494f2723057086a84e373c6d071827f0b9d6d51f0fcb6c06c5d87c"
+    },
+    {
+      "path": "lab/storage-backend/ee4090_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "a09c26257ac3fc4cb44e837d5a672649f9c27f58af82fca84ad0aa969c69c97c"
+    },
+    {
+      "path": "lab/storage-backend/ee40cc_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "ebdcb18e3ff099c63601b3a717bc29afe09efd89ed75792c38fffa132d39ba89"
+    },
+    {
+      "path": "lab/storage-backend/ee40f6_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "8c33840b57e0b673eaefc2d448658c28c51dd148c56e377024bada3822761e99"
+    },
+    {
+      "path": "lab/storage-backend/effect_getpin_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "49648067c20ad8a83eba3ca6604a60a764bcebb8e6396dea3865e5dea699abbc"
+    },
+    {
+      "path": "lab/storage-backend/effect_request_probe.c",
+      "source": "test-backend authored C/H",
+      "sha256": "19d34e797f77f31f4f9db8e6cd8db31be6b5035823f0eb469714d714f76ad6c7"
+    },
+    {
+      "path": "lab/storage-backend/effect_test_service.c",
+      "source": "test-backend authored C/H",
+      "sha256": "42bf816122a356867c646a6472f0162d3353d1d21945228c3fcad0db194d8975"
+    },
+    {
+      "path": "lab/storage-backend/mcmnd_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "6448e97ff2c9973c53d4c80efcdb05608cb8031d57af1c9a70ab332c89188440"
+    },
+    {
+      "path": "lab/storage-backend/mcmnd_request_probe.c",
+      "source": "test-backend authored C/H",
+      "sha256": "431d41b5226d152a197fdc17e189f1f73f7836e435cf0e262a4c1893f6a11a2f"
+    },
+    {
+      "path": "lab/storage-backend/mcmnd_test_service.c",
+      "source": "test-backend authored C/H",
+      "sha256": "aab0afe983fb4ea29c6f6858454ebc69dd883a71f837df14b0ffed0cf2e118f1"
+    },
+    {
+      "path": "lab/storage-backend/mic_query_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "1ab01cfdef7a2722c7f411c22dcd23a64ab8d1442afe81f6e6a8a102f86931e4"
+    },
+    {
+      "path": "lab/storage-backend/mic_query_service.c",
+      "source": "test-backend authored C/H",
+      "sha256": "af9a9b69d3d1db0d72cb3857c8c24a9274f53d26c5cfc84a1179cd28bbf08f87"
+    },
+    {
+      "path": "lab/storage-backend/native_pin_contract.h",
+      "source": "test-backend authored C/H",
+      "sha256": "e6d5c9fabae38f43e6d40fd73ef780bca745385241a6db52953f2d087034a3ed"
+    },
+    {
+      "path": "lab/storage-backend/native_pin_runtime.h",
+      "source": "test-backend authored C/H",
+      "sha256": "5fb85f235b01e92a987ab0d359fd363f80e8ee61d0b764143e5581826bae941e"
+    },
+    {
+      "path": "lab/storage-backend/native_viewer_backend.py",
+      "source": "test-backend source script",
+      "sha256": "40eb4780c68a5ed1edf981aee7851e21228e5ee25c000237d73661aac2028a3f"
+    },
+    {
+      "path": "lab/storage-backend/prepare_backend_image.py",
+      "source": "test-backend source script",
+      "sha256": "9b36a79d4248d2196bb3b91b0f4df171549fa83d89f2be5c8dccee73b3dab1e9"
+    },
+    {
+      "path": "lab/storage-backend/prepare_pc_sensor_from_baseline.py",
+      "source": "test-backend source script",
+      "sha256": "2f8c314dc5a16f7fce171b15201b9960c2830120be7ccf27fcb5ab75e0a9249f"
+    },
+    {
+      "path": "lab/storage-backend/release_lock_test_service.c",
+      "source": "test-backend authored C/H",
+      "sha256": "98f7b4b03a446049e490f4f79ae239b01a8f39a372a9ee844248253941d11e3b"
+    },
+    {
+      "path": "lab/storage-backend/release4049_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "1748c71f43d8f4003e42adb1ed0c6a2dd6f10bd25ed05179f22d032045171c1e"
+    },
+    {
+      "path": "lab/storage-backend/release9_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "017929100763c65837f109bcb611539d91b1b9fcfc3b9adbbcf2ff2afc02ecab"
+    },
+    {
+      "path": "lab/storage-backend/sd_block_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "bdec3fc003254b53fbcbdd525f859f08968e348d022b70a6a3146fee1578770c"
+    },
+    {
+      "path": "lab/storage-backend/sd_info_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "7ebdb74fde761fd79687b95c779cda4adab9f4f09ed439455c34d02130b13ac0"
+    },
+    {
+      "path": "lab/storage-backend/sd_positional_io.h",
+      "source": "test-backend authored C/H",
+      "sha256": "eff22a110278d951913729bfb0c0a731ed9d7171b81b8dcfee52acf5dae59062"
+    },
+    {
+      "path": "lab/storage-backend/spinal_native_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "ab518f1d10d7bc97db9375e089f27350a043e7ee6d742a06302a3c796de09ac5"
+    },
+    {
+      "path": "lab/storage-backend/spinal404a_error_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "9bc7df7a63d6c0b71da7f5d75ed8e102bf87bcd61cb8fd68c42f5f8a54922046"
+    },
+    {
+      "path": "lab/storage-backend/storage_control_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "3c9f60bc47ec3b72111c325e5ca4f18d70a516b9efdf048018089141bff299fc"
+    },
+    {
+      "path": "lab/storage-backend/storage_observe.c",
+      "source": "test-backend authored C/H",
+      "sha256": "db52a81c176f00273aa7ac29dc0ef90f190273c77651a1426043a73bc50ff6af"
+    },
+    {
+      "path": "lab/storage-backend/tcub_format3_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "2a4ebbd8822bc1ae83ac5a439657a642899b024dd83141fd1bfc8e56e381b27d"
+    },
+    {
+      "path": "lab/storage-backend/tcub_getpin_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "668f54fac0276277d7cf862070ab59cae870a9d3f069a1309be101d569502e82"
+    },
+    {
+      "path": "lab/storage-backend/tcub_regene_fixture.h",
+      "source": "test-backend authored C/H",
+      "sha256": "96d4973dc56f882ee026b81d61896ebcd6c305e762f9406efc325bab10406759"
+    },
+    {
+      "path": "lab/storage-backend/tcub_request_probe.c",
+      "source": "test-backend authored C/H",
+      "sha256": "6030568c2e6dd4ef5a024bebbe1840261d20cbcb05df65801467c742457922fa"
+    },
+    {
+      "path": "lab/storage-backend/tcub_test_service.c",
+      "source": "test-backend authored C/H",
+      "sha256": "713fc79fba1311eefa92d0874cdcbc1eb5f424721cfadbfa453064488970bec0"
+    },
+    {
+      "path": "lab/storage-backend/upm_boot_query.h",
+      "source": "test-backend authored C/H",
+      "sha256": "df3f8b1daf49fc1c7db27bf42f935c08f40dc35a83836f40536b50be580d4029"
+    },
+    {
+      "path": "lab/storage-backend/upm_boot_service.c",
+      "source": "test-backend authored C/H",
+      "sha256": "7531af84f76e0a1c79c8c7503bff77ee34d5d5f6eb66482cae250aa736bbc288"
+    },
+    {
+      "path": "lab/storage-backend/vdf_completion_contract.h",
+      "source": "test-backend authored C/H",
+      "sha256": "909a15b27cff3234bbdfcc90268188f995aa30a034c674ec4467725cf5c5e5d9"
+    },
+    {
+      "path": "lab/storage-backend/vdf_request_probe.c",
+      "source": "test-backend authored C/H",
+      "sha256": "012492cc958530a3bd09dcc32af424b82e757802f080171d4cd08059935782dd"
+    },
+    {
+      "path": "lab/storage-backend/vdf_test_service.c",
+      "source": "test-backend authored C/H",
+      "sha256": "745bf66c290a1f7038dccdb4b33ab8e9d85ba1fd72339b88af563139aa187ae4"
+    },
+    {
+      "path": "lab/storage-backend/vdf_yuv_layout.h",
+      "source": "test-backend authored C/H",
+      "sha256": "bba6761ffd7e94cffb06c11d6e22b69adb8b4191fb4fac6f413a53548148e9e3"
+    },
+    {
+      "path": "lab/storage-backend/virtual_sd_backing.h",
+      "source": "test-backend authored C/H",
+      "sha256": "0494ac2443c7c1010a11f8c050f2295b13133bef83a7618c7a19c99fc22b60e2"
+    },
+    {
+      "path": "lab/transformers/native-path-v1/build_guest.py",
+      "source": "native path transformer",
+      "sha256": "0695572508c27b1898ab7cbd6c0f86c5ba6eec82342dd35c1a08038feb34642c"
+    },
+    {
+      "path": "lab/transformers/native-path-v1/control.py",
+      "source": "native path transformer",
+      "sha256": "d336c32c1a7cfec8f4efb6c3a90166ad58b1e35cc23793c45fba2d1792ec5fa8"
+    },
+    {
+      "path": "lab/transformers/native-path-v1/launch.py",
+      "source": "native path transformer",
+      "sha256": "a1278f8a9bf1d56bb6d8bae6dfefa327544cc178164f810cfc4bdc100486d006"
+    },
+    {
+      "path": "lab/transformers/native-path-v1/observer_patch.py",
+      "source": "native path transformer",
+      "sha256": "f13b0dff1d4a2d83f781ccc39bc0e0959000663ac67e22cbacb11120241b8588"
+    },
+    {
+      "path": "lab/transformers/native-path-v1/prepare_host.py",
+      "source": "native path transformer",
+      "sha256": "44dbc41408bf944ca83e251258f01e8f72f3e5dffa59b524311cc531fc03c0f0"
+    },
+    {
+      "path": "lab/transformers/native-regression-v2/control.py",
+      "source": "regression v2 transformer",
+      "sha256": "b549078cd7041fd987161aee6590da844f001b09ae1cf7354ac3902f8417caa2"
+    },
+    {
+      "path": "lab/transformers/native-regression-v2/launch.py",
+      "source": "regression v2 transformer",
+      "sha256": "df49cfdb2fdc580f9d30abb861db220b1db06f28864e58c3acb01f95d565b8d2"
+    },
+    {
+      "path": "lab/transformers/native-regression-v2/prepare_guest.py",
+      "source": "regression v2 transformer",
+      "sha256": "7b65b0d01e0038ad64c83daa40c3cfc347553824b13fe5291d5cccda770bcee8"
+    },
+    {
+      "path": "lab/transformers/native-regression-v2/run_guest.py",
+      "source": "regression v2 transformer",
+      "sha256": "7628ffc80d9ad421a9c3eff1e8ed31c0fda98875b740d07921ccee0aa6859f3b"
+    },
+    {
+      "path": "scripts/camera.py",
+      "source": "live project source delta",
+      "sha256": "347b20868502583985b5f1cecfd47b82b38cdf219e0002a1e3ecca3cbab93aa4"
+    },
+    {
+      "path": "source/ui/a7m3-menu-receiver-status.h",
+      "source": "live project source delta",
+      "sha256": "b32f4e9d0d7f9b8a8306a9c7e714ad4d1177e27af07e1061167632fdb7a08a48"
+    },
+    {
+      "path": "source/ui/ui-input-command.h",
+      "source": "live project source delta",
+      "sha256": "12b63c8c26bbc5f5f18dd2875b9dc6f5c1189406447d8c654b5e22c53ffb803b"
+    },
+    {
+      "path": "source/ui/ui-menu-layout-observation.h",
+      "source": "live project source delta",
+      "sha256": "70c566c9d393a6fe13e311e416c3f3024a63ffc013748cdac8eeafd9d8dfdbf6"
+    },
+    {
+      "path": "source/ui/ui-observe.c",
+      "source": "live project source delta",
+      "sha256": "88f4e642e9968319e7c7f3ed19947a12e0be8240d2103b7d0aa022beb6c28909"
+    },
+    {
+      "path": "source/ui/ui-pointer-mode-experiment.h",
+      "source": "live project source delta",
+      "sha256": "960787a3c8721edceb643e7a35f915b5993d2dcd1c83551df173479c93231183"
+    },
+    {
+      "path": "source/ui/ui-present.h",
+      "source": "live project source delta",
+      "sha256": "0a7fd8166e0fb88d2f76d2339895b865aa89061f19d36457ad870c27c3d4b171"
+    },
+    {
+      "path": "source/ui/ui-touch-instrument.h",
+      "source": "live project source delta",
+      "sha256": "efd13e3ba3830d33db5981495ea3cfcc011b673ce3200d1a37de5081a202ebd0"
+    }
+  ]
+}

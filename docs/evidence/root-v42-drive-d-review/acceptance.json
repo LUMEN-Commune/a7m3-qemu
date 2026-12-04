@@ -1,0 +1,119 @@
+{
+  "status": "PASS_DRIVE_D_LONG_HISTORY_FN",
+  "pin": {
+    "pid": 630356,
+    "run": "/project/output/20261204-083930",
+    "archive_sha256": "5a2740a937a6bf77a13209888cba6891d4f6e8879c128630f268266babff2bb2"
+  },
+  "actions": 32,
+  "taps": 22,
+  "fn_sequence": 3,
+  "fn_terminal": {
+    "sequence": 3,
+    "status": "observed",
+    "family": "fn",
+    "view": "0x003599b8",
+    "manager_id": "0x00000044",
+    "input_base": "0x15010120",
+    "candidate": true,
+    "direct_open": false,
+    "retry": false
+  },
+  "boundary": {
+    "prepare_before": 1,
+    "prepare_after": 1,
+    "requests": [
+      {
+        "ordinal": 71,
+        "eid": "3036",
+        "accepted": 1,
+        "hex": "000036301b010080000000000000000000000000000000000c000100000000000000000000000000000000004d013e0000000000"
+      },
+      {
+        "ordinal": 72,
+        "eid": "412a",
+        "accepted": 0,
+        "hex": "05002a411d0100800130f5140000000000000000"
+      },
+      {
+        "ordinal": 73,
+        "eid": "4090",
+        "accepted": 1,
+        "hex": "050090401e0100800033f5140000000000000000"
+      },
+      {
+        "ordinal": 74,
+        "eid": "4074",
+        "accepted": 0,
+        "hex": "050074401f010080050002401f01008000050004401f010080000000050006401f01008000050007401f0100800005000c401f01008000000000000000370000"
+      },
+      {
+        "ordinal": 75,
+        "eid": "40cc",
+        "accepted": 1,
+        "hex": "0500cc4020010080000100000000000000000000"
+      },
+      {
+        "ordinal": 76,
+        "eid": "4000",
+        "accepted": 1,
+        "hex": "05000040210100800000000206010001020002000300000000000000000000000000000000000000f30000004000000068479c08"
+      },
+      {
+        "ordinal": 77,
+        "eid": "4036",
+        "accepted": 1,
+        "hex": "0500364022010080000201000000000000000000"
+      },
+      {
+        "ordinal": 78,
+        "eid": "3024",
+        "accepted": 0,
+        "hex": "00002430230100800017f7140000000000000000"
+      },
+      {
+        "ordinal": 79,
+        "eid": "4108",
+        "accepted": 0,
+        "hex": "05000841250100800001f7140000000000000000"
+      },
+      {
+        "ordinal": 80,
+        "eid": "302a",
+        "accepted": 1,
+        "hex": "00002a3026010080001df7140000000000000000"
+      },
+      {
+        "ordinal": 81,
+        "eid": "401b",
+        "accepted": 1,
+        "hex": "05001b4027010080000001000100000000000000"
+      },
+      {
+        "ordinal": 82,
+        "eid": "3003",
+        "accepted": 1,
+        "hex": "00000330280100800000000000000000000000000000000000000000000000000000000000000000000000004d013e0000000000"
+      }
+    ],
+    "range": [
+      15076735,
+      15927416
+    ],
+    "sha256": "1c795ed3727a7f9ba816e22f36cba5cebf76a5506904b05d48cea48cdb888763"
+  },
+  "prepare_by_sample": {
+    "initial": 1,
+    "network_entry": 1,
+    "network_return": 1,
+    "last_menu": 1,
+    "after_back": 1,
+    "fn": 1
+  },
+  "seconds_install_to_fn": 957.4115002149774,
+  "seconds_back_to_fn": 16.512329400982708,
+  "frame": "private-run/output/20261204-083930/viewer-0084.png",
+  "frame_sha256": "ab9a44d797e861d837ef338484ffc0f4804b387904282a9035fd88e4ff16a48b",
+  "fn_serial_sha256": "698372a23336b6652506772c0ad3e72de0069dbf1a2b2524e6bb8d6e2ff3a572",
+  "limitation": "One pinned PC backend comparison; no physical acceptance or universal menu guarantee."
+}

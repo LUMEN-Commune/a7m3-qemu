@@ -1,0 +1,38 @@
+{
+  "status": "PASS_CLOSED_STOCK_PREWARM_RENDER_CONTROL",
+  "pin": {
+    "pid": 2313126,
+    "run": "/project/output/20261204-125244",
+    "archive_sha256": "b76e808b24d78d50a5ce0c0f21e683addcc7b782271b07fbd31d91327390d739"
+  },
+  "prewarm_history_matched": true,
+  "native_runtime_absent_before_after": true,
+  "original_marker_reentry_normal": true,
+  "original_aspect_43_commit_and_reentry_normal": true,
+  "aspect_off_restored_and_reopened": true,
+  "final_fn_visible_slots": 12,
+  "normal_close": true,
+  "pids_absent": [
+    2313124,
+    2313125,
+    2313126
+  ],
+  "terminal_sha256": {
+    "private-run/work/a7-native-regression-v48-stock-prewarm-clock/supervisor-start.json": "a8ab45ca9cf94c6fc0937c5e063190cf1d0f695f008732d76735308837322ea2",
+    "private-run/work/a7-native-regression-v48-stock-prewarm-clock/supervisor-complete.json": "1629f09001bd7103f0d330baae3126da5eb1509f0c7ad9c77bf222e190504062",
+    "private-run/work/a7-native-regression-v48-stock-prewarm-clock/native-viewer-session.json": "aa17812d6c9ac8b2ff4516f7667e89426c1e5f7c68531f2c577efda957e6eab0",
+    "private-run/output/20261204-125244/shutdown.json": "813d5321dbe8877adc03114ed3c5a3532c823c6b99030d6f866db459dda37712",
+    "private-run/output/20261204-125244/image-result.json": "b9c611d4f4dd375ee58c667fb3991c057d3e46416706879383953c3e7a111812",
+    "private-run/stock-prewarm-render-v2/clock-uart.log": "8a5f4fab16cc5d6b905c2ca80f01a71a34a6cc0ea485896df46400da5a5e02af"
+  },
+  "clock_result": {
+    "transport_status": "COMPLETE_CHECKSUMMED",
+    "wire_bytes": 34177,
+    "wire_sha256": "1d6c0dedc72a2b665321c351cecf962d09d1aaca7bec71886d4cac82e79cd085",
+    "guest_envelope": "BUSY_SNAPSHOT",
+    "schema_status": "REJECTED",
+    "schema_reason": "GUEST_ENVELOPE_REJECTED"
+  },
+  "causal_attribution_to_runtime_install": "UNPROVEN; no-runtime prewarm control did not reproduce stale reentry, timing/interaction coverage differ",
+  "physical_acceptance": false
+}

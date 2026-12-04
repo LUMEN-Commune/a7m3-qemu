@@ -47,8 +47,10 @@ static inline size_t ui_range_clear_span(const void *record)
     memcpy(p,record,sizeof p);
     if (p[1] != 3 || p[17] || p[18] != 0x0f100001 || (p[15] & 7) || (p[16] & 7) ||
         p[15] < 0x20000000u || p[16] > 0x40000000u || p[16] <= p[15] ||
-        p[16] - p[15] != UI_PRESENT_BYTES) return 0;
-    return UI_PRESENT_BYTES;
+        (p[16] - p[15] != UI_PRESENT_BYTES &&
+         p[16] - p[15] != 0x2f800u && p[16] - p[15] != 0x6e000u)) return 0;
+    /* Same type-3 zero-pattern/control descriptor; exact observed byte extents. */
+    return p[16] - p[15];
 }
 
 static inline int ui_range_clear(unsigned char *dst, size_t ds, const void *record)

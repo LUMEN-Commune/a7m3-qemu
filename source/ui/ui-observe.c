@@ -36,6 +36,7 @@ static void record(const char *name, uintptr_t value)
         getpid(),syscall(224),name,(unsigned long)value);
     if (length>0 && length<(int)sizeof line) write(2,line,length);
 }
+#include "ui-touch-instrument.h" /* A7M3_TOUCH_INSTRUMENTATION_V1 */
 static uintptr_t observe_draw(uintptr_t a,uintptr_t b,uintptr_t c,uintptr_t d)
 {
     unsigned frame=++draw_count;
@@ -46,6 +47,7 @@ static uintptr_t observe_draw(uintptr_t a,uintptr_t b,uintptr_t c,uintptr_t d)
         inspect_gemini_counts();
     }
     try_original_menu();
+    ui_touch_drain(); /* original draw/UI thread */
     return result;
 }
 #include "ui-image-decode.h"
@@ -129,32 +131,70 @@ static void *input_worker(void *unused)
     cfmakeraw(&terminal);
     if (tcsetattr(fd,TCSANOW,&terminal)) { record("input.raw.error",errno); close(fd); return NULL; }
     record("input.ready",1);
-    char command[32]; unsigned length=0;
+    char command[UI_COMMAND_MAX_LENGTH];
+    unsigned length=0;
+    int overflow=0;
     for (;;) {
         char byte;
         ssize_t n=read(fd,&byte,1);
         if (n<0 && errno==EINTR) continue;
         if (n!=1) { record("input.read.error",errno); close(fd); return NULL; }
         if (byte!='\n') {
-            if (length<sizeof command-1) command[length++]=byte;
+            if (length<sizeof command) command[length++]=byte;
+            else overflow=1;
             continue;
         }
-        int action=ui_command_action(command,length);
+        ui_input_command parsed;
+        int valid=!overflow && ui_command_parse(command,length,&parsed);
         length=0;
-        if (!action || !__sync_fetch_and_add(&shooting_page_opened,0)) continue;
+        overflow=0;
+        if (!valid) { record("input.command.reject",1); continue; }
+        int action=(int)parsed.kind;
+        if (action==UI_COMMAND_POINTER_ON || action==UI_COMMAND_POINTER_OFF ||
+            action==UI_COMMAND_STATUS || action==UI_COMMAND_TAP ||
+            action==UI_COMMAND_DRAG) {
+            if (action!=UI_COMMAND_STATUS &&
+                !__sync_fetch_and_add(&shooting_page_opened,0)) {
+                record("input.touch.not_ready",action);
+                continue;
+            }
+            if (action==UI_COMMAND_TAP || action==UI_COMMAND_DRAG) {
+                headless_request_capture();
+                int posted=ui_touch_post(&parsed);
+                pthread_mutex_lock(&touch_queue.lock);
+                ++touch_queue.accepted;
+                ++touch_queue.executed;
+                pthread_mutex_unlock(&touch_queue.lock);
+                ui_touch_write_action(action==UI_COMMAND_TAP ? "tap" : "drag", &parsed, posted);
+                continue;
+            }
+            if (!ui_touch_enqueue(&parsed)) {
+                record("input.touch.queue_full",action);
+                continue;
+            }
+            record("input.touch.queued",action);
+            headless_request_capture();
+            continue;
+        }
+        if (!__sync_fetch_and_add(&shooting_page_opened,0)) continue;
         headless_request_capture();
-        if (action==3) { record("input.snapshot",1); continue; }
+        if (action==UI_COMMAND_SNAPSHOT) { record("input.snapshot",1); continue; }
         void (*callback)(int,uint32_t *)=dlsym(RTLD_NEXT,"_ZN12InputService16callback_convertEiP16_InfraInputEvent");
         if (!callback) { record("input.callback.error",1); continue; }
-        uint32_t base=action==4 ? 0x15010060 : action==5 ? 0x150101a0 : 0x15010110;
+        uint32_t base=action==UI_COMMAND_ENTER ? 0x15010060 :
+                      action==UI_COMMAND_DISP ? 0x150101a0 :
+                      action==UI_COMMAND_NAV7 ? 0x15010070 :
+                      action==UI_COMMAND_NAV8 ? 0x15010080 :
+                      action==UI_COMMAND_NAV9 ? 0x15010090 :
+                      action==UI_COMMAND_NAVA ? 0x150100a0 : 0x15010110;
         uint32_t event[6]={base,0,0,0,0,0};
         callback(0,event);
-        record(action>=4 ? "input.key.press" : "input.menu.press",event[0]+1);
+        record(action>=UI_COMMAND_ENTER ? "input.key.press" : "input.menu.press",event[0]+1);
         usleep(50000);
         event[2]=1;
         callback(0,event);
-        record(action>=4 ? "input.key.release" : "input.menu.release",event[0]+2);
-        if (action<=2) __sync_lock_test_and_set(&ui_action_request,action);
+        record(action>=UI_COMMAND_ENTER ? "input.key.release" : "input.menu.release",event[0]+2);
+        if (action<=UI_COMMAND_BACK) __sync_lock_test_and_set(&ui_action_request,action);
     }
 }
 
@@ -195,6 +235,11 @@ static void software_range_clear(uint32_t *request)
     size_t span = ui_range_clear_span(request);
     struct surface_mapping dst;
     if (!span || map_surface(request[15],span,&dst)) {
+        char descriptor[256];
+        int descriptor_size=snprintf(descriptor,sizeof descriptor,
+            "UI_CLEAR_DESCRIPTOR {\"type\":%u,\"start\":%u,\"end\":%u,\"pattern\":%u,\"control\":%u,\"span\":%lu}\n",
+            request[1],request[15],request[16],request[17],request[18],(unsigned long)span);
+        if(descriptor_size>0 && descriptor_size<(int)sizeof descriptor) write(2,descriptor,descriptor_size);
         record("GPE.clear.UNSUPPORTED", request[15]);
         record("GPE.clear.end", request[16]);
         record("GPE.clear.pattern", request[17]);

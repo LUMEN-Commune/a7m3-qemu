@@ -1,0 +1,24 @@
+{
+  "status": "PASS_SINGLE_TOUCH_PENDING_CATEGORIZED_RETURN",
+  "pin": {
+    "pid": 1609405,
+    "run": "/project/output/20261204-112826",
+    "archive_sha256": "4785d441fd1776ca54a7131ff607951970e7ccd708399ba5965dc482cdca8474"
+  },
+  "previous_failure": "private-run/marker-aspect-compare-v1/pending-return-failure.json",
+  "before": "private-run/pending-date-live-v46/v46-pending-date-footer-marker-4e5120f11b95434e8b36052f9948b733/witness.json",
+  "after": "private-run/pending-date-live-v46/v46-pending-date-footer-marker-row2-popup-ced0b1fbce4d48ab819ef29707c2008a/popup-witness.json",
+  "input_journal": "private-run/native-regression-v2/v46-pending-date-footer/aspect-step-pending-return-first-touch.json",
+  "single_contact": true,
+  "before_group_mode": 2,
+  "before_receiver_active": 0,
+  "after_receiver_active": 1,
+  "generation": [
+    30,
+    31
+  ],
+  "original_off_preserved": true,
+  "physical_camera_tested": false,
+  "full_menu_acceptance": false,
+  "separate_unresolved_entry_render": "private-run/pending-date-live-v46/reentry-render-mismatch.json"
+}

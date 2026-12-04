@@ -1,0 +1,4397 @@
+{
+  "status": "PASS_STOCK_KEYS_VISUAL_READBACK",
+  "case": "v41c-fn-drive",
+  "pid": 2379520,
+  "run": "/project/output/20261203-233120",
+  "archive_sha256": "aeed179162b980022b65fd64d7480d80437e19f07c4f171c01a968194810df7d",
+  "scope": "PC synthetic Drive completion backend C; no touch hooks installed; not physical hardware acceptance",
+  "commands": [
+    {
+      "command": "fn",
+      "source": "native-path-v1-26e3e44a68e3470abd81eb035c42d4a3"
+    },
+    {
+      "command": "enter",
+      "source": "native-path-v1-06cc2681dcdc4d55a3af0c900f6f8b9b"
+    },
+    {
+      "command": "nav8",
+      "source": "native-path-v1-2e6fa41091864240aa4053ec5af27b36"
+    },
+    {
+      "command": "nav8",
+      "source": "native-path-v1-536b94f1a0134589ab1dfb041d783008"
+    },
+    {
+      "command": "enter",
+      "source": "native-path-v1-c37cf13a9e9d48b8934e87bc4bd088b9"
+    },
+    {
+      "command": "fn",
+      "source": "native-path-v1-59167142cdd24ff0bf5b3b27713564fc"
+    },
+    {
+      "command": "enter",
+      "source": "native-path-v1-aa716b8671ee4097ba18475398ff87bf"
+    },
+    {
+      "command": "nav7",
+      "source": "native-path-v1-acf7a9af4a1e4a4aa2d2ecc8e840d608"
+    },
+    {
+      "command": "nav7",
+      "source": "native-path-v1-b88c0478cc7f40cab86ef4a6e70d36b1"
+    },
+    {
+      "command": "enter",
+      "source": "native-path-v1-c3cf17e1aa774715a69e91183f78dc8b"
+    },
+    {
+      "command": "fn",
+      "source": "native-path-v1-db238a87a2214670a653111d5aea83a1"
+    },
+    {
+      "command": "enter",
+      "source": "native-path-v1-b023b36c093247aca8df4b55f0a76707"
+    },
+    {
+      "command": "back",
+      "source": "native-path-v1-4ac6bff4254a45bca426359cb8d202c4"
+    },
+    {
+      "command": "back",
+      "source": "native-path-v1-970c473fb2b845d7b2177d64c6861f0e"
+    }
+  ],
+  "frames": {
+    "single_initial": {
+      "path": "private-run/output/20261203-233120/viewer-0003.png",
+      "sha256": "f9c3574d83488c4c8758c6bb4001a75f062c68c886f457be104aeb9820ac1ff1",
+      "metadata": {
+        "frame": 465,
+        "record_index": 0,
+        "bitmap": 353288,
+        "source_physical": 581435392,
+        "width": 640,
+        "height": 480,
+        "format": 1,
+        "bpp": 2,
+        "stride": 1280,
+        "byte_length": 614400,
+        "segments": [
+          {
+            "frame": 465,
+            "index": 0,
+            "physical": 195076096,
+            "capture_offset": 0,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 1,
+            "physical": 195997696,
+            "capture_offset": 4096,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 2,
+            "physical": 194703360,
+            "capture_offset": 8192,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 3,
+            "physical": 194707456,
+            "capture_offset": 12288,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 4,
+            "physical": 194793472,
+            "capture_offset": 16384,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 5,
+            "physical": 194797568,
+            "capture_offset": 20480,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 6,
+            "physical": 194883584,
+            "capture_offset": 24576,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 7,
+            "physical": 194887680,
+            "capture_offset": 28672,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 8,
+            "physical": 194809856,
+            "capture_offset": 32768,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 9,
+            "physical": 194813952,
+            "capture_offset": 36864,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 10,
+            "physical": 194768896,
+            "capture_offset": 40960,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 11,
+            "physical": 194772992,
+            "capture_offset": 45056,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 12,
+            "physical": 194842624,
+            "capture_offset": 49152,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 13,
+            "physical": 194846720,
+            "capture_offset": 53248,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 14,
+            "physical": 194818048,
+            "capture_offset": 57344,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 15,
+            "physical": 194822144,
+            "capture_offset": 61440,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 16,
+            "physical": 194760704,
+            "capture_offset": 65536,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 17,
+            "physical": 194764800,
+            "capture_offset": 69632,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 18,
+            "physical": 194850816,
+            "capture_offset": 73728,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 19,
+            "physical": 194854912,
+            "capture_offset": 77824,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 20,
+            "physical": 195506176,
+            "capture_offset": 81920,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 21,
+            "physical": 194101248,
+            "capture_offset": 86016,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 22,
+            "physical": 194105344,
+            "capture_offset": 90112,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 23,
+            "physical": 194093056,
+            "capture_offset": 94208,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 24,
+            "physical": 194711552,
+            "capture_offset": 98304,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 25,
+            "physical": 194715648,
+            "capture_offset": 102400,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 26,
+            "physical": 194867200,
+            "capture_offset": 106496,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 27,
+            "physical": 194871296,
+            "capture_offset": 110592,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 28,
+            "physical": 194891776,
+            "capture_offset": 114688,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 29,
+            "physical": 194895872,
+            "capture_offset": 118784,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 30,
+            "physical": 194736128,
+            "capture_offset": 122880,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 31,
+            "physical": 194740224,
+            "capture_offset": 126976,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 32,
+            "physical": 194826240,
+            "capture_offset": 131072,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 33,
+            "physical": 194830336,
+            "capture_offset": 135168,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 34,
+            "physical": 194899968,
+            "capture_offset": 139264,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 35,
+            "physical": 194904064,
+            "capture_offset": 143360,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 36,
+            "physical": 194646016,
+            "capture_offset": 147456,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 37,
+            "physical": 194650112,
+            "capture_offset": 151552,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 38,
+            "physical": 194654208,
+            "capture_offset": 155648,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 39,
+            "physical": 194658304,
+            "capture_offset": 159744,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 40,
+            "physical": 194859008,
+            "capture_offset": 163840,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 41,
+            "physical": 194863104,
+            "capture_offset": 167936,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 42,
+            "physical": 194785280,
+            "capture_offset": 172032,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 43,
+            "physical": 194789376,
+            "capture_offset": 176128,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 44,
+            "physical": 194678784,
+            "capture_offset": 180224,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 45,
+            "physical": 194682880,
+            "capture_offset": 184320,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 46,
+            "physical": 194801664,
+            "capture_offset": 188416,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 47,
+            "physical": 194805760,
+            "capture_offset": 192512,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 48,
+            "physical": 194875392,
+            "capture_offset": 196608,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 49,
+            "physical": 194879488,
+            "capture_offset": 200704,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 50,
+            "physical": 194588672,
+            "capture_offset": 204800,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 51,
+            "physical": 194592768,
+            "capture_offset": 208896,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 52,
+            "physical": 194596864,
+            "capture_offset": 212992,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 53,
+            "physical": 194600960,
+            "capture_offset": 217088,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 54,
+            "physical": 194834432,
+            "capture_offset": 221184,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 55,
+            "physical": 194838528,
+            "capture_offset": 225280,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 56,
+            "physical": 194727936,
+            "capture_offset": 229376,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 57,
+            "physical": 194732032,
+            "capture_offset": 233472,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 58,
+            "physical": 194621440,
+            "capture_offset": 237568,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 59,
+            "physical": 194625536,
+            "capture_offset": 241664,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 60,
+            "physical": 194744320,
+            "capture_offset": 245760,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 61,
+            "physical": 194748416,
+            "capture_offset": 249856,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 62,
+            "physical": 194752512,
+            "capture_offset": 253952,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 63,
+            "physical": 194756608,
+            "capture_offset": 258048,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 64,
+            "physical": 194531328,
+            "capture_offset": 262144,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 65,
+            "physical": 194535424,
+            "capture_offset": 266240,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 66,
+            "physical": 194539520,
+            "capture_offset": 270336,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 67,
+            "physical": 194543616,
+            "capture_offset": 274432,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 68,
+            "physical": 194777088,
+            "capture_offset": 278528,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 69,
+            "physical": 194781184,
+            "capture_offset": 282624,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 70,
+            "physical": 194670592,
+            "capture_offset": 286720,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 71,
+            "physical": 194674688,
+            "capture_offset": 290816,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 72,
+            "physical": 194564096,
+            "capture_offset": 294912,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 73,
+            "physical": 194568192,
+            "capture_offset": 299008,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 74,
+            "physical": 194686976,
+            "capture_offset": 303104,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 75,
+            "physical": 194691072,
+            "capture_offset": 307200,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 76,
+            "physical": 194695168,
+            "capture_offset": 311296,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 77,
+            "physical": 194699264,
+            "capture_offset": 315392,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 78,
+            "physical": 193818624,
+            "capture_offset": 319488,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 79,
+            "physical": 193822720,
+            "capture_offset": 323584,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 80,
+            "physical": 193826816,
+            "capture_offset": 327680,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 81,
+            "physical": 193830912,
+            "capture_offset": 331776,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 82,
+            "physical": 194719744,
+            "capture_offset": 335872,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 83,
+            "physical": 194723840,
+            "capture_offset": 339968,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 84,
+            "physical": 194613248,
+            "capture_offset": 344064,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 85,
+            "physical": 194617344,
+            "capture_offset": 348160,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 86,
+            "physical": 193851392,
+            "capture_offset": 352256,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 87,
+            "physical": 194510848,
+            "capture_offset": 356352,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 88,
+            "physical": 194629632,
+            "capture_offset": 360448,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 89,
+            "physical": 194633728,
+            "capture_offset": 364544,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 90,
+            "physical": 194637824,
+            "capture_offset": 368640,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 91,
+            "physical": 194641920,
+            "capture_offset": 372736,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 92,
+            "physical": 193761280,
+            "capture_offset": 376832,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 93,
+            "physical": 193765376,
+            "capture_offset": 380928,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 94,
+            "physical": 193769472,
+            "capture_offset": 385024,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 95,
+            "physical": 193773568,
+            "capture_offset": 389120,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 96,
+            "physical": 194662400,
+            "capture_offset": 393216,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 97,
+            "physical": 194666496,
+            "capture_offset": 397312,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 98,
+            "physical": 194555904,
+            "capture_offset": 401408,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 99,
+            "physical": 194560000,
+            "capture_offset": 405504,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 100,
+            "physical": 193794048,
+            "capture_offset": 409600,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 101,
+            "physical": 193798144,
+            "capture_offset": 413696,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 102,
+            "physical": 194572288,
+            "capture_offset": 417792,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 103,
+            "physical": 194576384,
+            "capture_offset": 421888,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 104,
+            "physical": 194580480,
+            "capture_offset": 425984,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 105,
+            "physical": 194584576,
+            "capture_offset": 430080,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 106,
+            "physical": 195145728,
+            "capture_offset": 434176,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 107,
+            "physical": 195149824,
+            "capture_offset": 438272,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 108,
+            "physical": 195104768,
+            "capture_offset": 442368,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 109,
+            "physical": 195108864,
+            "capture_offset": 446464,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 110,
+            "physical": 194605056,
+            "capture_offset": 450560,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 111,
+            "physical": 194609152,
+            "capture_offset": 454656,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 112,
+            "physical": 193843200,
+            "capture_offset": 458752,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 113,
+            "physical": 193847296,
+            "capture_offset": 462848,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 114,
+            "physical": 193736704,
+            "capture_offset": 466944,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 115,
+            "physical": 193740800,
+            "capture_offset": 471040,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 116,
+            "physical": 194514944,
+            "capture_offset": 475136,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 117,
+            "physical": 194519040,
+            "capture_offset": 479232,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 118,
+            "physical": 194523136,
+            "capture_offset": 483328,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 119,
+            "physical": 194527232,
+            "capture_offset": 487424,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 120,
+            "physical": 193728512,
+            "capture_offset": 491520,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 121,
+            "physical": 193732608,
+            "capture_offset": 495616,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 122,
+            "physical": 195129344,
+            "capture_offset": 499712,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 123,
+            "physical": 195133440,
+            "capture_offset": 503808,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 124,
+            "physical": 194547712,
+            "capture_offset": 507904,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 125,
+            "physical": 194551808,
+            "capture_offset": 512000,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 126,
+            "physical": 193785856,
+            "capture_offset": 516096,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 127,
+            "physical": 193789952,
+            "capture_offset": 520192,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 128,
+            "physical": 193744896,
+            "capture_offset": 524288,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 129,
+            "physical": 193748992,
+            "capture_offset": 528384,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 130,
+            "physical": 195162112,
+            "capture_offset": 532480,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 131,
+            "physical": 193724416,
+            "capture_offset": 536576,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 132,
+            "physical": 193810432,
+            "capture_offset": 540672,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 133,
+            "physical": 193814528,
+            "capture_offset": 544768,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 134,
+            "physical": 195080192,
+            "capture_offset": 548864,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 135,
+            "physical": 195084288,
+            "capture_offset": 552960,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 136,
+            "physical": 195088384,
+            "capture_offset": 557056,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 137,
+            "physical": 195092480,
+            "capture_offset": 561152,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 138,
+            "physical": 193802240,
+            "capture_offset": 565248,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 139,
+            "physical": 193806336,
+            "capture_offset": 569344,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 140,
+            "physical": 193777664,
+            "capture_offset": 573440,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 141,
+            "physical": 193781760,
+            "capture_offset": 577536,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 142,
+            "physical": 193835008,
+            "capture_offset": 581632,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 143,
+            "physical": 193839104,
+            "capture_offset": 585728,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 144,
+            "physical": 195137536,
+            "capture_offset": 589824,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 145,
+            "physical": 195141632,
+            "capture_offset": 593920,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 146,
+            "physical": 193753088,
+            "capture_offset": 598016,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 147,
+            "physical": 193757184,
+            "capture_offset": 602112,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 148,
+            "physical": 195153920,
+            "capture_offset": 606208,
+            "length": 4096
+          },
+          {
+            "frame": 465,
+            "index": 149,
+            "physical": 195158016,
+            "capture_offset": 610304,
+            "length": 4096
+          }
+        ],
+        "fingerprint_fnv1a64": "da8066a994f76074",
+        "composite_applied": true,
+        "camera_rgb_fnv1a64": "777a2e5ff99444d1",
+        "osd_rgba4444_fnv1a64": "0490c992df70f0a4",
+        "output_rgba4444_fnv1a64": "da8066a994f76074",
+        "alpha_zero_pixels": 257194,
+        "alpha_partial_pixels": 6897,
+        "alpha_opaque_pixels": 43109,
+        "committed_menu_frame": false,
+        "raw_sha256": "a5f9d450a343c7f7a7d9171cb1916e6b68898a8b1e34547e7007acd058594460",
+        "label": "viewer-0003",
+        "png": "/project/output/20261203-233120/viewer-0003.png",
+        "fresh_native_presentation": true,
+        "capture_kind": "pinned native presentation; QMP physical read and hash verified"
+      }
+    },
+    "timer_selected": {
+      "path": "private-run/output/20261203-233120/viewer-0006.png",
+      "sha256": "a678caaa2e67ba2c5f1c6d0308e9bc765c32c94a9b790aeb981144a252446698",
+      "metadata": {
+        "frame": 476,
+        "record_index": 0,
+        "bitmap": 1837296,
+        "source_physical": 582049792,
+        "width": 640,
+        "height": 480,
+        "format": 1,
+        "bpp": 2,
+        "stride": 1280,
+        "byte_length": 614400,
+        "segments": [
+          {
+            "frame": 476,
+            "index": 0,
+            "physical": 193957888,
+            "capture_offset": 0,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 1,
+            "physical": 199143424,
+            "capture_offset": 4096,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 2,
+            "physical": 199106560,
+            "capture_offset": 8192,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 3,
+            "physical": 195186688,
+            "capture_offset": 12288,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 4,
+            "physical": 199622656,
+            "capture_offset": 16384,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 5,
+            "physical": 199200768,
+            "capture_offset": 20480,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 6,
+            "physical": 201203712,
+            "capture_offset": 24576,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 7,
+            "physical": 200822784,
+            "capture_offset": 28672,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 8,
+            "physical": 198959104,
+            "capture_offset": 32768,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 9,
+            "physical": 194392064,
+            "capture_offset": 36864,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 10,
+            "physical": 199081984,
+            "capture_offset": 40960,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 11,
+            "physical": 199655424,
+            "capture_offset": 45056,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 12,
+            "physical": 199630848,
+            "capture_offset": 49152,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 13,
+            "physical": 194256896,
+            "capture_offset": 53248,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 14,
+            "physical": 192950272,
+            "capture_offset": 57344,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 15,
+            "physical": 200802304,
+            "capture_offset": 61440,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 16,
+            "physical": 200744960,
+            "capture_offset": 65536,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 17,
+            "physical": 209428480,
+            "capture_offset": 69632,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 18,
+            "physical": 199213056,
+            "capture_offset": 73728,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 19,
+            "physical": 198881280,
+            "capture_offset": 77824,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 20,
+            "physical": 194244608,
+            "capture_offset": 81920,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 21,
+            "physical": 199077888,
+            "capture_offset": 86016,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 22,
+            "physical": 201068544,
+            "capture_offset": 90112,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 23,
+            "physical": 201187328,
+            "capture_offset": 94208,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 24,
+            "physical": 209539072,
+            "capture_offset": 98304,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 25,
+            "physical": 192946176,
+            "capture_offset": 102400,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 26,
+            "physical": 199229440,
+            "capture_offset": 106496,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 27,
+            "physical": 200691712,
+            "capture_offset": 110592,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 28,
+            "physical": 200806400,
+            "capture_offset": 114688,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 29,
+            "physical": 200966144,
+            "capture_offset": 118784,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 30,
+            "physical": 200970240,
+            "capture_offset": 122880,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 31,
+            "physical": 194912256,
+            "capture_offset": 126976,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 32,
+            "physical": 194916352,
+            "capture_offset": 131072,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 33,
+            "physical": 201064448,
+            "capture_offset": 135168,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 34,
+            "physical": 200974336,
+            "capture_offset": 139264,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 35,
+            "physical": 194273280,
+            "capture_offset": 143360,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 36,
+            "physical": 201191424,
+            "capture_offset": 147456,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 37,
+            "physical": 193036288,
+            "capture_offset": 151552,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 38,
+            "physical": 193040384,
+            "capture_offset": 155648,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 39,
+            "physical": 198098944,
+            "capture_offset": 159744,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 40,
+            "physical": 198103040,
+            "capture_offset": 163840,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 41,
+            "physical": 198868992,
+            "capture_offset": 167936,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 42,
+            "physical": 198873088,
+            "capture_offset": 172032,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 43,
+            "physical": 199811072,
+            "capture_offset": 176128,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 44,
+            "physical": 199815168,
+            "capture_offset": 180224,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 45,
+            "physical": 195166208,
+            "capture_offset": 184320,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 46,
+            "physical": 195170304,
+            "capture_offset": 188416,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 47,
+            "physical": 199098368,
+            "capture_offset": 192512,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 48,
+            "physical": 199102464,
+            "capture_offset": 196608,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 49,
+            "physical": 200695808,
+            "capture_offset": 200704,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 50,
+            "physical": 200699904,
+            "capture_offset": 204800,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 51,
+            "physical": 194265088,
+            "capture_offset": 208896,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 52,
+            "physical": 194269184,
+            "capture_offset": 212992,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 53,
+            "physical": 199065600,
+            "capture_offset": 217088,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 54,
+            "physical": 199069696,
+            "capture_offset": 221184,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 55,
+            "physical": 199057408,
+            "capture_offset": 225280,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 56,
+            "physical": 199061504,
+            "capture_offset": 229376,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 57,
+            "physical": 199016448,
+            "capture_offset": 233472,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 58,
+            "physical": 199020544,
+            "capture_offset": 237568,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 59,
+            "physical": 209543168,
+            "capture_offset": 241664,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 60,
+            "physical": 209547264,
+            "capture_offset": 245760,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 61,
+            "physical": 200826880,
+            "capture_offset": 249856,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 62,
+            "physical": 200830976,
+            "capture_offset": 253952,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 63,
+            "physical": 209420288,
+            "capture_offset": 258048,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 64,
+            "physical": 209424384,
+            "capture_offset": 262144,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 65,
+            "physical": 195190784,
+            "capture_offset": 266240,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 66,
+            "physical": 195194880,
+            "capture_offset": 270336,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 67,
+            "physical": 194248704,
+            "capture_offset": 274432,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 68,
+            "physical": 194252800,
+            "capture_offset": 278528,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 69,
+            "physical": 194232320,
+            "capture_offset": 282624,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 70,
+            "physical": 194236416,
+            "capture_offset": 286720,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 71,
+            "physical": 195977216,
+            "capture_offset": 290816,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 72,
+            "physical": 195981312,
+            "capture_offset": 294912,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 73,
+            "physical": 200105984,
+            "capture_offset": 299008,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 74,
+            "physical": 200110080,
+            "capture_offset": 303104,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 75,
+            "physical": 198991872,
+            "capture_offset": 307200,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 76,
+            "physical": 198995968,
+            "capture_offset": 311296,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 77,
+            "physical": 201195520,
+            "capture_offset": 315392,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 78,
+            "physical": 201199616,
+            "capture_offset": 319488,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 79,
+            "physical": 193126400,
+            "capture_offset": 323584,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 80,
+            "physical": 193130496,
+            "capture_offset": 327680,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 81,
+            "physical": 193134592,
+            "capture_offset": 331776,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 82,
+            "physical": 193138688,
+            "capture_offset": 335872,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 83,
+            "physical": 209223680,
+            "capture_offset": 339968,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 84,
+            "physical": 209227776,
+            "capture_offset": 344064,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 85,
+            "physical": 200736768,
+            "capture_offset": 348160,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 86,
+            "physical": 200740864,
+            "capture_offset": 352256,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 87,
+            "physical": 193961984,
+            "capture_offset": 356352,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 88,
+            "physical": 193966080,
+            "capture_offset": 360448,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 89,
+            "physical": 201039872,
+            "capture_offset": 364544,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 90,
+            "physical": 201043968,
+            "capture_offset": 368640,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 91,
+            "physical": 192954368,
+            "capture_offset": 372736,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 92,
+            "physical": 192958464,
+            "capture_offset": 376832,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 93,
+            "physical": 192962560,
+            "capture_offset": 380928,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 94,
+            "physical": 192966656,
+            "capture_offset": 385024,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 95,
+            "physical": 194920448,
+            "capture_offset": 389120,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 96,
+            "physical": 194924544,
+            "capture_offset": 393216,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 97,
+            "physical": 194928640,
+            "capture_offset": 397312,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 98,
+            "physical": 194932736,
+            "capture_offset": 401408,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 99,
+            "physical": 193675264,
+            "capture_offset": 405504,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 100,
+            "physical": 193679360,
+            "capture_offset": 409600,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 101,
+            "physical": 193683456,
+            "capture_offset": 413696,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 102,
+            "physical": 193687552,
+            "capture_offset": 417792,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 103,
+            "physical": 194461696,
+            "capture_offset": 421888,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 104,
+            "physical": 194465792,
+            "capture_offset": 425984,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 105,
+            "physical": 194469888,
+            "capture_offset": 430080,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 106,
+            "physical": 194473984,
+            "capture_offset": 434176,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 107,
+            "physical": 201048064,
+            "capture_offset": 438272,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 108,
+            "physical": 201052160,
+            "capture_offset": 442368,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 109,
+            "physical": 201056256,
+            "capture_offset": 446464,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 110,
+            "physical": 201060352,
+            "capture_offset": 450560,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 111,
+            "physical": 193970176,
+            "capture_offset": 454656,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 112,
+            "physical": 193974272,
+            "capture_offset": 458752,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 113,
+            "physical": 193978368,
+            "capture_offset": 462848,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 114,
+            "physical": 199864320,
+            "capture_offset": 466944,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 115,
+            "physical": 195952640,
+            "capture_offset": 471040,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 116,
+            "physical": 200757248,
+            "capture_offset": 475136,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 117,
+            "physical": 200761344,
+            "capture_offset": 479232,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 118,
+            "physical": 200765440,
+            "capture_offset": 483328,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 119,
+            "physical": 201097216,
+            "capture_offset": 487424,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 120,
+            "physical": 201101312,
+            "capture_offset": 491520,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 121,
+            "physical": 201105408,
+            "capture_offset": 495616,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 122,
+            "physical": 194949120,
+            "capture_offset": 499712,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 123,
+            "physical": 194953216,
+            "capture_offset": 503808,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 124,
+            "physical": 199856128,
+            "capture_offset": 507904,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 125,
+            "physical": 199860224,
+            "capture_offset": 512000,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 126,
+            "physical": 199831552,
+            "capture_offset": 516096,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 127,
+            "physical": 199835648,
+            "capture_offset": 520192,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 128,
+            "physical": 195956736,
+            "capture_offset": 524288,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 129,
+            "physical": 195960832,
+            "capture_offset": 528384,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 130,
+            "physical": 193982464,
+            "capture_offset": 532480,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 131,
+            "physical": 200753152,
+            "capture_offset": 536576,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 132,
+            "physical": 194940928,
+            "capture_offset": 540672,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 133,
+            "physical": 194945024,
+            "capture_offset": 544768,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 134,
+            "physical": 199847936,
+            "capture_offset": 548864,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 135,
+            "physical": 195985408,
+            "capture_offset": 552960,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 136,
+            "physical": 194957312,
+            "capture_offset": 557056,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 137,
+            "physical": 194961408,
+            "capture_offset": 561152,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 138,
+            "physical": 201109504,
+            "capture_offset": 565248,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 139,
+            "physical": 199852032,
+            "capture_offset": 569344,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 140,
+            "physical": 199823360,
+            "capture_offset": 573440,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 141,
+            "physical": 199827456,
+            "capture_offset": 577536,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 142,
+            "physical": 195964928,
+            "capture_offset": 581632,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 143,
+            "physical": 194936832,
+            "capture_offset": 585728,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 144,
+            "physical": 199839744,
+            "capture_offset": 589824,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 145,
+            "physical": 199843840,
+            "capture_offset": 593920,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 146,
+            "physical": 194965504,
+            "capture_offset": 598016,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 147,
+            "physical": 199819264,
+            "capture_offset": 602112,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 148,
+            "physical": 195989504,
+            "capture_offset": 606208,
+            "length": 4096
+          },
+          {
+            "frame": 476,
+            "index": 149,
+            "physical": 195993600,
+            "capture_offset": 610304,
+            "length": 4096
+          }
+        ],
+        "fingerprint_fnv1a64": "4adc6f3f5e545e43",
+        "composite_applied": true,
+        "camera_rgb_fnv1a64": "777a2e5ff99444d1",
+        "osd_rgba4444_fnv1a64": "6c3503de2f7184f9",
+        "output_rgba4444_fnv1a64": "4adc6f3f5e545e43",
+        "alpha_zero_pixels": 250510,
+        "alpha_partial_pixels": 9977,
+        "alpha_opaque_pixels": 46713,
+        "committed_menu_frame": false,
+        "raw_sha256": "517cbe3178a524afebcd941c78d498e13ba5e11dec2011b38d96a544a289b408",
+        "label": "viewer-0006",
+        "png": "/project/output/20261203-233120/viewer-0006.png",
+        "fresh_native_presentation": true,
+        "capture_kind": "pinned native presentation; QMP physical read and hash verified"
+      }
+    },
+    "timer_reopened": {
+      "path": "private-run/output/20261203-233120/viewer-0011.png",
+      "sha256": "a678caaa2e67ba2c5f1c6d0308e9bc765c32c94a9b790aeb981144a252446698",
+      "metadata": {
+        "frame": 507,
+        "record_index": 0,
+        "bitmap": 353288,
+        "source_physical": 581435392,
+        "width": 640,
+        "height": 480,
+        "format": 1,
+        "bpp": 2,
+        "stride": 1280,
+        "byte_length": 614400,
+        "segments": [
+          {
+            "frame": 507,
+            "index": 0,
+            "physical": 193957888,
+            "capture_offset": 0,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 1,
+            "physical": 199143424,
+            "capture_offset": 4096,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 2,
+            "physical": 200974336,
+            "capture_offset": 8192,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 3,
+            "physical": 194273280,
+            "capture_offset": 12288,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 4,
+            "physical": 199622656,
+            "capture_offset": 16384,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 5,
+            "physical": 199200768,
+            "capture_offset": 20480,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 6,
+            "physical": 192950272,
+            "capture_offset": 24576,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 7,
+            "physical": 200802304,
+            "capture_offset": 28672,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 8,
+            "physical": 198959104,
+            "capture_offset": 32768,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 9,
+            "physical": 194392064,
+            "capture_offset": 36864,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 10,
+            "physical": 201068544,
+            "capture_offset": 40960,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 11,
+            "physical": 201187328,
+            "capture_offset": 45056,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 12,
+            "physical": 199630848,
+            "capture_offset": 49152,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 13,
+            "physical": 194256896,
+            "capture_offset": 53248,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 14,
+            "physical": 199213056,
+            "capture_offset": 57344,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 15,
+            "physical": 198881280,
+            "capture_offset": 61440,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 16,
+            "physical": 200806400,
+            "capture_offset": 65536,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 17,
+            "physical": 200966144,
+            "capture_offset": 69632,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 18,
+            "physical": 199106560,
+            "capture_offset": 73728,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 19,
+            "physical": 195186688,
+            "capture_offset": 77824,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 20,
+            "physical": 194244608,
+            "capture_offset": 81920,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 21,
+            "physical": 199077888,
+            "capture_offset": 86016,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 22,
+            "physical": 199229440,
+            "capture_offset": 90112,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 23,
+            "physical": 200691712,
+            "capture_offset": 94208,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 24,
+            "physical": 201191424,
+            "capture_offset": 98304,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 25,
+            "physical": 193036288,
+            "capture_offset": 102400,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 26,
+            "physical": 201203712,
+            "capture_offset": 106496,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 27,
+            "physical": 200822784,
+            "capture_offset": 110592,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 28,
+            "physical": 198103040,
+            "capture_offset": 114688,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 29,
+            "physical": 198868992,
+            "capture_offset": 118784,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 30,
+            "physical": 198873088,
+            "capture_offset": 122880,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 31,
+            "physical": 199811072,
+            "capture_offset": 126976,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 32,
+            "physical": 200744960,
+            "capture_offset": 131072,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 33,
+            "physical": 209428480,
+            "capture_offset": 135168,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 34,
+            "physical": 199081984,
+            "capture_offset": 139264,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 35,
+            "physical": 199655424,
+            "capture_offset": 143360,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 36,
+            "physical": 199102464,
+            "capture_offset": 147456,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 37,
+            "physical": 200695808,
+            "capture_offset": 151552,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 38,
+            "physical": 200699904,
+            "capture_offset": 155648,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 39,
+            "physical": 194265088,
+            "capture_offset": 159744,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 40,
+            "physical": 209539072,
+            "capture_offset": 163840,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 41,
+            "physical": 192946176,
+            "capture_offset": 167936,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 42,
+            "physical": 199069696,
+            "capture_offset": 172032,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 43,
+            "physical": 199057408,
+            "capture_offset": 176128,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 44,
+            "physical": 199061504,
+            "capture_offset": 180224,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 45,
+            "physical": 199016448,
+            "capture_offset": 184320,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 46,
+            "physical": 200970240,
+            "capture_offset": 188416,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 47,
+            "physical": 194912256,
+            "capture_offset": 192512,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 48,
+            "physical": 194916352,
+            "capture_offset": 196608,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 49,
+            "physical": 201064448,
+            "capture_offset": 200704,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 50,
+            "physical": 200830976,
+            "capture_offset": 204800,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 51,
+            "physical": 209420288,
+            "capture_offset": 208896,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 52,
+            "physical": 209424384,
+            "capture_offset": 212992,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 53,
+            "physical": 195190784,
+            "capture_offset": 217088,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 54,
+            "physical": 193040384,
+            "capture_offset": 221184,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 55,
+            "physical": 198098944,
+            "capture_offset": 225280,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 56,
+            "physical": 194252800,
+            "capture_offset": 229376,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 57,
+            "physical": 194232320,
+            "capture_offset": 233472,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 58,
+            "physical": 194236416,
+            "capture_offset": 237568,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 59,
+            "physical": 195977216,
+            "capture_offset": 241664,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 60,
+            "physical": 199815168,
+            "capture_offset": 245760,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 61,
+            "physical": 195166208,
+            "capture_offset": 249856,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 62,
+            "physical": 195170304,
+            "capture_offset": 253952,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 63,
+            "physical": 199098368,
+            "capture_offset": 258048,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 64,
+            "physical": 198995968,
+            "capture_offset": 262144,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 65,
+            "physical": 201195520,
+            "capture_offset": 266240,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 66,
+            "physical": 201199616,
+            "capture_offset": 270336,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 67,
+            "physical": 193126400,
+            "capture_offset": 274432,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 68,
+            "physical": 194269184,
+            "capture_offset": 278528,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 69,
+            "physical": 199065600,
+            "capture_offset": 282624,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 70,
+            "physical": 193138688,
+            "capture_offset": 286720,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 71,
+            "physical": 209223680,
+            "capture_offset": 290816,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 72,
+            "physical": 209227776,
+            "capture_offset": 294912,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 73,
+            "physical": 200736768,
+            "capture_offset": 299008,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 74,
+            "physical": 199020544,
+            "capture_offset": 303104,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 75,
+            "physical": 209543168,
+            "capture_offset": 307200,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 76,
+            "physical": 209547264,
+            "capture_offset": 311296,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 77,
+            "physical": 200826880,
+            "capture_offset": 315392,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 78,
+            "physical": 201043968,
+            "capture_offset": 319488,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 79,
+            "physical": 192954368,
+            "capture_offset": 323584,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 80,
+            "physical": 192958464,
+            "capture_offset": 327680,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 81,
+            "physical": 192962560,
+            "capture_offset": 331776,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 82,
+            "physical": 195194880,
+            "capture_offset": 335872,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 83,
+            "physical": 194248704,
+            "capture_offset": 339968,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 84,
+            "physical": 194924544,
+            "capture_offset": 344064,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 85,
+            "physical": 194928640,
+            "capture_offset": 348160,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 86,
+            "physical": 194932736,
+            "capture_offset": 352256,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 87,
+            "physical": 193675264,
+            "capture_offset": 356352,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 88,
+            "physical": 195981312,
+            "capture_offset": 360448,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 89,
+            "physical": 200105984,
+            "capture_offset": 364544,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 90,
+            "physical": 200110080,
+            "capture_offset": 368640,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 91,
+            "physical": 198991872,
+            "capture_offset": 372736,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 92,
+            "physical": 194465792,
+            "capture_offset": 376832,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 93,
+            "physical": 194469888,
+            "capture_offset": 380928,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 94,
+            "physical": 194473984,
+            "capture_offset": 385024,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 95,
+            "physical": 201048064,
+            "capture_offset": 389120,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 96,
+            "physical": 193130496,
+            "capture_offset": 393216,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 97,
+            "physical": 193134592,
+            "capture_offset": 397312,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 98,
+            "physical": 201060352,
+            "capture_offset": 401408,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 99,
+            "physical": 193970176,
+            "capture_offset": 405504,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 100,
+            "physical": 193974272,
+            "capture_offset": 409600,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 101,
+            "physical": 193978368,
+            "capture_offset": 413696,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 102,
+            "physical": 200740864,
+            "capture_offset": 417792,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 103,
+            "physical": 193961984,
+            "capture_offset": 421888,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 104,
+            "physical": 193966080,
+            "capture_offset": 425984,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 105,
+            "physical": 201039872,
+            "capture_offset": 430080,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 106,
+            "physical": 200765440,
+            "capture_offset": 434176,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 107,
+            "physical": 201097216,
+            "capture_offset": 438272,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 108,
+            "physical": 201101312,
+            "capture_offset": 442368,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 109,
+            "physical": 201105408,
+            "capture_offset": 446464,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 110,
+            "physical": 192966656,
+            "capture_offset": 450560,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 111,
+            "physical": 194920448,
+            "capture_offset": 454656,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 112,
+            "physical": 199856128,
+            "capture_offset": 458752,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 113,
+            "physical": 199860224,
+            "capture_offset": 462848,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 114,
+            "physical": 194965504,
+            "capture_offset": 466944,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 115,
+            "physical": 199819264,
+            "capture_offset": 471040,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 116,
+            "physical": 193679360,
+            "capture_offset": 475136,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 117,
+            "physical": 193683456,
+            "capture_offset": 479232,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 118,
+            "physical": 193687552,
+            "capture_offset": 483328,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 119,
+            "physical": 194461696,
+            "capture_offset": 487424,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 120,
+            "physical": 194940928,
+            "capture_offset": 491520,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 121,
+            "physical": 194945024,
+            "capture_offset": 495616,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 122,
+            "physical": 199831552,
+            "capture_offset": 499712,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 123,
+            "physical": 199835648,
+            "capture_offset": 503808,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 124,
+            "physical": 201052160,
+            "capture_offset": 507904,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 125,
+            "physical": 201056256,
+            "capture_offset": 512000,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 126,
+            "physical": 201109504,
+            "capture_offset": 516096,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 127,
+            "physical": 199852032,
+            "capture_offset": 520192,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 128,
+            "physical": 195956736,
+            "capture_offset": 524288,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 129,
+            "physical": 195960832,
+            "capture_offset": 528384,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 130,
+            "physical": 199847936,
+            "capture_offset": 532480,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 131,
+            "physical": 195985408,
+            "capture_offset": 536576,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 132,
+            "physical": 200757248,
+            "capture_offset": 540672,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 133,
+            "physical": 200761344,
+            "capture_offset": 544768,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 134,
+            "physical": 195964928,
+            "capture_offset": 548864,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 135,
+            "physical": 194936832,
+            "capture_offset": 552960,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 136,
+            "physical": 194957312,
+            "capture_offset": 557056,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 137,
+            "physical": 194961408,
+            "capture_offset": 561152,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 138,
+            "physical": 199864320,
+            "capture_offset": 565248,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 139,
+            "physical": 195952640,
+            "capture_offset": 569344,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 140,
+            "physical": 199823360,
+            "capture_offset": 573440,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 141,
+            "physical": 199827456,
+            "capture_offset": 577536,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 142,
+            "physical": 194949120,
+            "capture_offset": 581632,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 143,
+            "physical": 194953216,
+            "capture_offset": 585728,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 144,
+            "physical": 199839744,
+            "capture_offset": 589824,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 145,
+            "physical": 199843840,
+            "capture_offset": 593920,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 146,
+            "physical": 193982464,
+            "capture_offset": 598016,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 147,
+            "physical": 200753152,
+            "capture_offset": 602112,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 148,
+            "physical": 195989504,
+            "capture_offset": 606208,
+            "length": 4096
+          },
+          {
+            "frame": 507,
+            "index": 149,
+            "physical": 195993600,
+            "capture_offset": 610304,
+            "length": 4096
+          }
+        ],
+        "fingerprint_fnv1a64": "4adc6f3f5e545e43",
+        "composite_applied": true,
+        "camera_rgb_fnv1a64": "777a2e5ff99444d1",
+        "osd_rgba4444_fnv1a64": "6c3503de2f7184f9",
+        "output_rgba4444_fnv1a64": "4adc6f3f5e545e43",
+        "alpha_zero_pixels": 250510,
+        "alpha_partial_pixels": 9977,
+        "alpha_opaque_pixels": 46713,
+        "committed_menu_frame": false,
+        "raw_sha256": "517cbe3178a524afebcd941c78d498e13ba5e11dec2011b38d96a544a289b408",
+        "label": "viewer-0011",
+        "png": "/project/output/20261203-233120/viewer-0011.png",
+        "fresh_native_presentation": true,
+        "capture_kind": "pinned native presentation; QMP physical read and hash verified"
+      }
+    },
+    "single_restored_reopened": {
+      "path": "private-run/output/20261203-233120/viewer-0020.png",
+      "sha256": "f9c3574d83488c4c8758c6bb4001a75f062c68c886f457be104aeb9820ac1ff1",
+      "metadata": {
+        "frame": 547,
+        "record_index": 0,
+        "bitmap": 353288,
+        "source_physical": 581435392,
+        "width": 640,
+        "height": 480,
+        "format": 1,
+        "bpp": 2,
+        "stride": 1280,
+        "byte_length": 614400,
+        "segments": [
+          {
+            "frame": 547,
+            "index": 0,
+            "physical": 195465216,
+            "capture_offset": 0,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 1,
+            "physical": 195067904,
+            "capture_offset": 4096,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 2,
+            "physical": 195522560,
+            "capture_offset": 8192,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 3,
+            "physical": 208162816,
+            "capture_offset": 12288,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 4,
+            "physical": 195448832,
+            "capture_offset": 16384,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 5,
+            "physical": 194052096,
+            "capture_offset": 20480,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 6,
+            "physical": 207974400,
+            "capture_offset": 24576,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 7,
+            "physical": 195035136,
+            "capture_offset": 28672,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 8,
+            "physical": 195514368,
+            "capture_offset": 32768,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 9,
+            "physical": 195518464,
+            "capture_offset": 36864,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 10,
+            "physical": 207908864,
+            "capture_offset": 40960,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 11,
+            "physical": 195461120,
+            "capture_offset": 45056,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 12,
+            "physical": 199602176,
+            "capture_offset": 49152,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 13,
+            "physical": 207966208,
+            "capture_offset": 53248,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 14,
+            "physical": 195473408,
+            "capture_offset": 57344,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 15,
+            "physical": 208048128,
+            "capture_offset": 61440,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 16,
+            "physical": 207986688,
+            "capture_offset": 65536,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 17,
+            "physical": 195059712,
+            "capture_offset": 69632,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 18,
+            "physical": 195072000,
+            "capture_offset": 73728,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 19,
+            "physical": 195444736,
+            "capture_offset": 77824,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 20,
+            "physical": 195039232,
+            "capture_offset": 81920,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 21,
+            "physical": 197144576,
+            "capture_offset": 86016,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 22,
+            "physical": 194109440,
+            "capture_offset": 90112,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 23,
+            "physical": 207978496,
+            "capture_offset": 94208,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 24,
+            "physical": 208166912,
+            "capture_offset": 98304,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 25,
+            "physical": 195043328,
+            "capture_offset": 102400,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 26,
+            "physical": 195063808,
+            "capture_offset": 106496,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 27,
+            "physical": 194097152,
+            "capture_offset": 110592,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 28,
+            "physical": 208113664,
+            "capture_offset": 114688,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 29,
+            "physical": 208117760,
+            "capture_offset": 118784,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 30,
+            "physical": 208011264,
+            "capture_offset": 122880,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 31,
+            "physical": 200421376,
+            "capture_offset": 126976,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 32,
+            "physical": 194031616,
+            "capture_offset": 131072,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 33,
+            "physical": 195469312,
+            "capture_offset": 135168,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 34,
+            "physical": 195047424,
+            "capture_offset": 139264,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 35,
+            "physical": 208105472,
+            "capture_offset": 143360,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 36,
+            "physical": 208052224,
+            "capture_offset": 147456,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 37,
+            "physical": 208093184,
+            "capture_offset": 151552,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 38,
+            "physical": 200486912,
+            "capture_offset": 155648,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 39,
+            "physical": 195477504,
+            "capture_offset": 159744,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 40,
+            "physical": 195481600,
+            "capture_offset": 163840,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 41,
+            "physical": 208125952,
+            "capture_offset": 167936,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 42,
+            "physical": 208134144,
+            "capture_offset": 172032,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 43,
+            "physical": 208138240,
+            "capture_offset": 176128,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 44,
+            "physical": 208146432,
+            "capture_offset": 180224,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 45,
+            "physical": 208031744,
+            "capture_offset": 184320,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 46,
+            "physical": 208039936,
+            "capture_offset": 188416,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 47,
+            "physical": 208228352,
+            "capture_offset": 192512,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 48,
+            "physical": 207958016,
+            "capture_offset": 196608,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 49,
+            "physical": 208175104,
+            "capture_offset": 200704,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 50,
+            "physical": 208064512,
+            "capture_offset": 204800,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 51,
+            "physical": 207892480,
+            "capture_offset": 208896,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 52,
+            "physical": 207900672,
+            "capture_offset": 212992,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 53,
+            "physical": 207994880,
+            "capture_offset": 217088,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 54,
+            "physical": 208003072,
+            "capture_offset": 221184,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 55,
+            "physical": 208252928,
+            "capture_offset": 225280,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 56,
+            "physical": 208261120,
+            "capture_offset": 229376,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 57,
+            "physical": 208265216,
+            "capture_offset": 233472,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 58,
+            "physical": 208273408,
+            "capture_offset": 237568,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 59,
+            "physical": 208072704,
+            "capture_offset": 241664,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 60,
+            "physical": 208076800,
+            "capture_offset": 245760,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 61,
+            "physical": 208179200,
+            "capture_offset": 249856,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 62,
+            "physical": 208187392,
+            "capture_offset": 253952,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 63,
+            "physical": 208195584,
+            "capture_offset": 258048,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 64,
+            "physical": 208199680,
+            "capture_offset": 262144,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 65,
+            "physical": 208207872,
+            "capture_offset": 266240,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 66,
+            "physical": 208220160,
+            "capture_offset": 270336,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 67,
+            "physical": 208019456,
+            "capture_offset": 274432,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 68,
+            "physical": 208023552,
+            "capture_offset": 278528,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 69,
+            "physical": 208384000,
+            "capture_offset": 282624,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 70,
+            "physical": 208392192,
+            "capture_offset": 286720,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 71,
+            "physical": 208400384,
+            "capture_offset": 290816,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 72,
+            "physical": 208404480,
+            "capture_offset": 294912,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 73,
+            "physical": 208150528,
+            "capture_offset": 299008,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 74,
+            "physical": 208154624,
+            "capture_offset": 303104,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 75,
+            "physical": 208310272,
+            "capture_offset": 307200,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 76,
+            "physical": 208318464,
+            "capture_offset": 311296,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 77,
+            "physical": 208326656,
+            "capture_offset": 315392,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 78,
+            "physical": 208330752,
+            "capture_offset": 319488,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 79,
+            "physical": 208338944,
+            "capture_offset": 323584,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 80,
+            "physical": 208347136,
+            "capture_offset": 327680,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 81,
+            "physical": 208236544,
+            "capture_offset": 331776,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 82,
+            "physical": 208097280,
+            "capture_offset": 335872,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 83,
+            "physical": 193888256,
+            "capture_offset": 339968,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 84,
+            "physical": 193892352,
+            "capture_offset": 344064,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 85,
+            "physical": 194174976,
+            "capture_offset": 348160,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 86,
+            "physical": 194179072,
+            "capture_offset": 352256,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 87,
+            "physical": 208281600,
+            "capture_offset": 356352,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 88,
+            "physical": 208285696,
+            "capture_offset": 360448,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 89,
+            "physical": 201285632,
+            "capture_offset": 364544,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 90,
+            "physical": 201289728,
+            "capture_offset": 368640,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 91,
+            "physical": 195248128,
+            "capture_offset": 372736,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 92,
+            "physical": 195252224,
+            "capture_offset": 376832,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 93,
+            "physical": 208355328,
+            "capture_offset": 380928,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 94,
+            "physical": 208363520,
+            "capture_offset": 385024,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 95,
+            "physical": 208371712,
+            "capture_offset": 389120,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 96,
+            "physical": 208232448,
+            "capture_offset": 393216,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 97,
+            "physical": 194011136,
+            "capture_offset": 397312,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 98,
+            "physical": 194015232,
+            "capture_offset": 401408,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 99,
+            "physical": 195280896,
+            "capture_offset": 405504,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 100,
+            "physical": 195284992,
+            "capture_offset": 409600,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 101,
+            "physical": 208297984,
+            "capture_offset": 413696,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 102,
+            "physical": 208306176,
+            "capture_offset": 417792,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 103,
+            "physical": 194134016,
+            "capture_offset": 421888,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 104,
+            "physical": 194138112,
+            "capture_offset": 425984,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 105,
+            "physical": 193863680,
+            "capture_offset": 430080,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 106,
+            "physical": 193867776,
+            "capture_offset": 434176,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 107,
+            "physical": 200458240,
+            "capture_offset": 438272,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 108,
+            "physical": 194154496,
+            "capture_offset": 442368,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 109,
+            "physical": 194158592,
+            "capture_offset": 446464,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 110,
+            "physical": 208244736,
+            "capture_offset": 450560,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 111,
+            "physical": 194068480,
+            "capture_offset": 454656,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 112,
+            "physical": 194072576,
+            "capture_offset": 458752,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 113,
+            "physical": 195510272,
+            "capture_offset": 462848,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 114,
+            "physical": 194150400,
+            "capture_offset": 466944,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 115,
+            "physical": 194002944,
+            "capture_offset": 471040,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 116,
+            "physical": 192974848,
+            "capture_offset": 475136,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 117,
+            "physical": 195239936,
+            "capture_offset": 479232,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 118,
+            "physical": 195244032,
+            "capture_offset": 483328,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 119,
+            "physical": 193986560,
+            "capture_offset": 487424,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 120,
+            "physical": 193990656,
+            "capture_offset": 491520,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 121,
+            "physical": 193896448,
+            "capture_offset": 495616,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 122,
+            "physical": 194088960,
+            "capture_offset": 499712,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 123,
+            "physical": 201277440,
+            "capture_offset": 503808,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 124,
+            "physical": 208375808,
+            "capture_offset": 507904,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 125,
+            "physical": 195436544,
+            "capture_offset": 512000,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 126,
+            "physical": 195452928,
+            "capture_offset": 516096,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 127,
+            "physical": 195432448,
+            "capture_offset": 520192,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 128,
+            "physical": 194060288,
+            "capture_offset": 524288,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 129,
+            "physical": 193880064,
+            "capture_offset": 528384,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 130,
+            "physical": 193900544,
+            "capture_offset": 532480,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 131,
+            "physical": 195264512,
+            "capture_offset": 536576,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 132,
+            "physical": 193859584,
+            "capture_offset": 540672,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 133,
+            "physical": 193875968,
+            "capture_offset": 544768,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 134,
+            "physical": 194043904,
+            "capture_offset": 548864,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 135,
+            "physical": 193912832,
+            "capture_offset": 552960,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 136,
+            "physical": 195231744,
+            "capture_offset": 557056,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 137,
+            "physical": 195440640,
+            "capture_offset": 561152,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 138,
+            "physical": 195260416,
+            "capture_offset": 565248,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 139,
+            "physical": 193855488,
+            "capture_offset": 569344,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 140,
+            "physical": 195428352,
+            "capture_offset": 573440,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 141,
+            "physical": 193916928,
+            "capture_offset": 577536,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 142,
+            "physical": 200437760,
+            "capture_offset": 581632,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 143,
+            "physical": 193884160,
+            "capture_offset": 585728,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 144,
+            "physical": 201281536,
+            "capture_offset": 589824,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 145,
+            "physical": 201302016,
+            "capture_offset": 593920,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 146,
+            "physical": 194162688,
+            "capture_offset": 598016,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 147,
+            "physical": 194048000,
+            "capture_offset": 602112,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 148,
+            "physical": 195268608,
+            "capture_offset": 606208,
+            "length": 4096
+          },
+          {
+            "frame": 547,
+            "index": 149,
+            "physical": 194125824,
+            "capture_offset": 610304,
+            "length": 4096
+          }
+        ],
+        "fingerprint_fnv1a64": "da8066a994f76074",
+        "composite_applied": true,
+        "camera_rgb_fnv1a64": "777a2e5ff99444d1",
+        "osd_rgba4444_fnv1a64": "0490c992df70f0a4",
+        "output_rgba4444_fnv1a64": "da8066a994f76074",
+        "alpha_zero_pixels": 257194,
+        "alpha_partial_pixels": 6897,
+        "alpha_opaque_pixels": 43109,
+        "committed_menu_frame": false,
+        "raw_sha256": "a5f9d450a343c7f7a7d9171cb1916e6b68898a8b1e34547e7007acd058594460",
+        "label": "viewer-0020",
+        "png": "/project/output/20261203-233120/viewer-0020.png",
+        "fresh_native_presentation": true,
+        "capture_kind": "pinned native presentation; QMP physical read and hash verified"
+      }
+    }
+  },
+  "original_single_restored": true
+}

@@ -1,0 +1,16 @@
+{
+  "launcher_sha256": "e128490dd7ea715bff3950602b3a3435fc4c3ed1eb68ebc66089a48134ae2b3f",
+  "launcher_mode": "0755",
+  "launcher_lf": true,
+  "launcher_only_three_path_replacements": true,
+  "linux_sh_syntax": true,
+  "state": "PASS",
+  "case": "v38-ee-c2",
+  "archive": "c295fffd034e035229a600e3849f52d2b275bfeb8b09ac7c0d498c511061342a",
+  "unlaunched": true,
+  "private_cards_verified": 2,
+  "source_loader_files_verified": 6,
+  "components_verified": 4,
+  "parser_equal_reviewed_b2": true,
+  "assigned_groups": 26
+}

@@ -1,2 +1,5 @@
-# Unified diff context whitespace belongs to the upstream files.
-*.patch -whitespace
+* text=auto eol=lf
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.xz -text

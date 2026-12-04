@@ -1,0 +1,155 @@
+{
+  "status": "PASS_DRIVE_D_LONG_HISTORY_FN",
+  "pin": {
+    "pid": 761745,
+    "run": "/project/output/20261204-085149",
+    "archive_sha256": "41ae87fc75f44225bd14ba6bcffa7334b2525665452e9c6915d019359617673f"
+  },
+  "actions": 32,
+  "taps": 22,
+  "fn_sequence": 3,
+  "fn_terminal": {
+    "sequence": 3,
+    "status": "observed",
+    "family": "fn",
+    "view": "0x002e2668",
+    "manager_id": "0x00000044",
+    "input_base": "0x15010120",
+    "candidate": true,
+    "direct_open": false,
+    "retry": false
+  },
+  "boundary": {
+    "prepare_before": 1,
+    "prepare_after": 1,
+    "requests": [
+      {
+        "ordinal": 72,
+        "eid": "3036",
+        "accepted": 1,
+        "hex": "0000363023010080000000000000000000000000000000000c00010000000000000000000000000000000000efda9a0600000000"
+      },
+      {
+        "ordinal": 73,
+        "eid": "412a",
+        "accepted": 0,
+        "hex": "05002a412501008001fdbb150000000000000000"
+      },
+      {
+        "ordinal": 74,
+        "eid": "4090",
+        "accepted": 1,
+        "hex": "05009040260100800000bc150000000000000000"
+      },
+      {
+        "ordinal": 75,
+        "eid": "4074",
+        "accepted": 0,
+        "hex": "0500744027010080050002402701008000050004402701008000000005000640270100800005000740270100800005000c402701008000000000000000370000"
+      },
+      {
+        "ordinal": 76,
+        "eid": "40cc",
+        "accepted": 1,
+        "hex": "0500cc4028010080000100000000000000000000"
+      },
+      {
+        "ordinal": 77,
+        "eid": "4000",
+        "accepted": 1,
+        "hex": "05000040290100800000000206010001020002000300000000000000000000000000000000000000020000004d013e0000000000"
+      },
+      {
+        "ordinal": 78,
+        "eid": "4036",
+        "accepted": 1,
+        "hex": "050036402a010080000201000000000000000000"
+      },
+      {
+        "ordinal": 79,
+        "eid": "3024",
+        "accepted": 0,
+        "hex": "000024302b010080007bbf150000000000000000"
+      },
+      {
+        "ordinal": 80,
+        "eid": "4108",
+        "accepted": 0,
+        "hex": "050008412d0100800001bf150000000000000000"
+      },
+      {
+        "ordinal": 81,
+        "eid": "302a",
+        "accepted": 1,
+        "hex": "00002a302e0100800080bf150000000000000000"
+      },
+      {
+        "ordinal": 82,
+        "eid": "401b",
+        "accepted": 1,
+        "hex": "05001b402f010080000001000100000000000000"
+      },
+      {
+        "ordinal": 83,
+        "eid": "3003",
+        "accepted": 1,
+        "hex": "0000033030010080000000000000000000000000000000000c00010000000000000000000000000000000000efda9a0600000000"
+      },
+      {
+        "ordinal": 84,
+        "eid": "4090",
+        "accepted": 1,
+        "hex": "050090403101008001bdc0150000000000000000"
+      },
+      {
+        "ordinal": 85,
+        "eid": "40f6",
+        "accepted": 1,
+        "hex": "0500f640320100800000e3150000000000000000"
+      },
+      {
+        "ordinal": 86,
+        "eid": "4067",
+        "accepted": 1,
+        "hex": "050067403301008000a5e31500000000ffffffff"
+      },
+      {
+        "ordinal": 87,
+        "eid": "408f",
+        "accepted": 0,
+        "hex": "05008f40340100800000f3150000000000000000"
+      },
+      {
+        "ordinal": 88,
+        "eid": "408d",
+        "accepted": 0,
+        "hex": "05008d4036010080000000000000000000000000"
+      },
+      {
+        "ordinal": 89,
+        "eid": "408c",
+        "accepted": 0,
+        "hex": "05008c403801008000ad03160000000000000000"
+      }
+    ],
+    "range": [
+      15737888,
+      16741491
+    ],
+    "sha256": "aee2e6881522b7e5bb234b6ac5b454f4044ddbcd9cf969ccc1144fba432f74de"
+  },
+  "prepare_by_sample": {
+    "initial": 1,
+    "network_entry": 1,
+    "network_return": 1,
+    "last_menu": 1,
+    "after_back": 1,
+    "fn": 1
+  },
+  "seconds_install_to_fn": 957.0581547969778,
+  "seconds_back_to_fn": 16.17730006200145,
+  "frame": "private-run/output/20261204-085149/viewer-0082.png",
+  "frame_sha256": "ab9a44d797e861d837ef338484ffc0f4804b387904282a9035fd88e4ff16a48b",
+  "fn_serial_sha256": "1b5f063814e2d5a30bccf898ede011438342ca3f931b859ddebd714a1e0cde5f",
+  "limitation": "One pinned PC backend comparison; no physical acceptance or universal menu guarantee."
+}

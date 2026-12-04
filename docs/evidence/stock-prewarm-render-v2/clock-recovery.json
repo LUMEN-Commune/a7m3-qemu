@@ -1,0 +1,24 @@
+{
+  "status": "PASS_ARCHIVED_TRANSPORT_RECOVERY_SCHEMA_REMAINS_REJECTED",
+  "request_source": "clock-read-22d4fa4b73774659a9d29e2a8aacbe4b",
+  "original_request_state_preserved": "UNKNOWN",
+  "raw_sha256": "8a5f4fab16cc5d6b905c2ca80f01a71a34a6cc0ea485896df46400da5a5e02af",
+  "canonical_sha256": "c189e08243957507133b8d2e8a0d5e1978bd706916799e1b5b713b9bbe1b2bcd",
+  "canonical_records": 359,
+  "identical_kernel_mirrors": 358,
+  "excluded_corrupted_kernel_mirrors": [
+    "UI_CLOCK_QUEUES_V2 e2ad843cbbfa4d1b DATA 12576 203120302030203020303039312035663033323866380a3630373009A7M3_GPE off=1804 val=20544d90 size=4"
+  ],
+  "recovery_basis": "Only complete column-zero records; all offsets/lengths and original terminal SHA independently verified. Kernel mirrors never supply payload bytes.",
+  "snapshot_sha256": "1d6c0dedc72a2b665321c351cecf962d09d1aaca7bec71886d4cac82e79cd085",
+  "diagnostic": {
+    "transport_status": "COMPLETE_CHECKSUMMED",
+    "wire_bytes": 34177,
+    "wire_sha256": "1d6c0dedc72a2b665321c351cecf962d09d1aaca7bec71886d4cac82e79cd085",
+    "guest_envelope": "BUSY_SNAPSHOT",
+    "schema_status": "REJECTED",
+    "schema_reason": "GUEST_ENVELOPE_REJECTED"
+  },
+  "guest_requests_added": 0,
+  "queue_occupancy": "UNOBSERVED"
+}

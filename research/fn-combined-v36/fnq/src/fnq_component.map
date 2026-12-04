@@ -1,0 +1,24 @@
+{
+  global:
+    a7m3_fnq_fn_entry;
+    a7m3_fnq_fn_exit;
+    a7m3_fnq_quick_entry;
+    a7m3_fnq_quick_exit;
+    a7m3_fnq_dialog_entry;
+    a7m3_fnq_dialog_exit;
+    a7m3_fnq_fn_on_mouse;
+    a7m3_fnq_quick_on_mouse;
+    a7m3_fnq_dialog_on_mouse;
+    a7m3_fnq_get_status;
+    a7m3_fnq_component_get_status;
+    a7m3_fnq_pointer;
+    a7m3_fnq_detail_pointer;
+    a7m3_fnq_detail_bind_ui;
+    a7m3_fnq_detail_has_pending;
+    a7m3_fnq_drag_pointer;
+    a7m3_fnq_drag_replay_safe;
+    a7m3_fnq_detail_tick;
+    a7m3_fnq_detail_probe;
+    a7m3_fnq_deployable;
+  local: *;
+};

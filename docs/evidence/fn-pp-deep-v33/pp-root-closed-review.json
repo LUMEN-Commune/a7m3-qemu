@@ -1,0 +1,33 @@
+{
+  "status": "PASS_CLOSED_PP_WITNESS",
+  "pin": {
+    "pid": 1605984,
+    "run": "/project/output/20261204-112704",
+    "archive_sha256": "ce9e319a5a5f45d03341920f91bfe7a3043bcac5188ce5ccf06ebcc7646d6afb"
+  },
+  "three_typed_snapshots": true,
+  "pp_off_restored_and_reopened": true,
+  "fn_open_closed": true,
+  "normal_shutdown": true,
+  "pids_absent": [
+    1605982,
+    1605983,
+    1605984
+  ],
+  "terminal_sha256": {
+    "private-run/work/a7-native-regression-v46-pp-deep-witness/supervisor-start.json": "8c346edce7095c0bbc33da17e92e34204c712ac57351e04b3fd120d0af996da5",
+    "private-run/work/a7-native-regression-v46-pp-deep-witness/supervisor-complete.json": "4b305f1bb4d9f2c96b9fb569a44afcf57ba6c5faf9f0821d585345935a9a68e5",
+    "private-run/work/a7-native-regression-v46-pp-deep-witness/native-viewer-session.json": "359eacffe5ffe608d394c410aa816157517c7e0bb9040647d448af70827bc96c",
+    "private-run/work/a7-native-regression-v46-pp-deep-witness/native-touch-trace-session.json": "22fbc5f1cc8d9713b29773390f008a998635e894c7acbd90e40b1cfe27bd7d92",
+    "private-run/output/20261204-112704/shutdown.json": "813d5321dbe8877adc03114ed3c5a3532c823c6b99030d6f866db459dda37712",
+    "private-run/output/20261204-112704/image-result.json": "a08824191061077a1c7ba44f55c6d30fbdbf1ce94050b909278584c3504530f9"
+  },
+  "row_rects_zero_not_click_geometry": true,
+  "back_mode6_stale_frame_separately_recorded": true,
+  "camera_acceptance": false,
+  "root_reran_verifier": true,
+  "root_visual_review": [
+    "viewer-0273.png: Picture Profile Off after reopen",
+    "viewer-0285.png: original Fn 2x6 grid"
+  ]
+}

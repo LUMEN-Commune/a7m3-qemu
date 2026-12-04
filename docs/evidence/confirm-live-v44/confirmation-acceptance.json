@@ -1,0 +1,216 @@
+{
+  "status": "PASS_PC_TEMPERATURE_CONFIRMATION_SCOPE",
+  "pin": {
+    "pid": 3661068,
+    "run": "/project/output/20261204-063959",
+    "archive_sha256": "0c06be9643b57ab5c8c34a243207d8aa47fb2ac6972aba7d1edcc655f85aff2e"
+  },
+  "negative_contacts": 7,
+  "cancel_proof": "cancel-acceptance.json",
+  "confirm_source": "native-path-v1-0fcff39e4185448bb16c7acc36330b45",
+  "confirm_owned_pair": 1,
+  "confirm_events": 1,
+  "high_retained": 1,
+  "original_standard_restored": 0,
+  "final_fn_sequence": 5,
+  "final_fn_frame": "private-run/output/20261204-063959/viewer-0120.png",
+  "final_shooting": {
+    "source": "fn-data-f69ce3aee3384c75a805c59aa8e89c5b",
+    "case": "v44-execute-confirm",
+    "core": {
+      "base_view": 0,
+      "dialog_view": 0,
+      "captured": 0,
+      "base_kind": 0,
+      "active_kind": 0,
+      "generation": 27,
+      "captured_mouse": 0,
+      "capture_owned": 0,
+      "busy": 0,
+      "ui_tid": 0,
+      "receiver_events": 0,
+      "receiver_rejects": 0,
+      "select_count": 0,
+      "confirm_count": 2,
+      "confirm_ok": 2,
+      "fallback_count": 0
+    },
+    "scene_raw": [
+      {
+        "address": 1875384,
+        "page": 151,
+        "mode": 2,
+        "vptr": 272251536,
+        "typeinfo": 272251896,
+        "name_pointer": 269983273
+      },
+      {
+        "address": 1875744,
+        "page": 154,
+        "mode": 1,
+        "vptr": 272258872,
+        "typeinfo": 272258828,
+        "name_pointer": 269988038
+      },
+      {
+        "address": 1876088,
+        "page": 152,
+        "mode": 1,
+        "vptr": 272253568,
+        "typeinfo": 272253928,
+        "name_pointer": 269984042
+      },
+      {
+        "address": 2894616,
+        "page": 190,
+        "mode": 0,
+        "vptr": 272237352,
+        "typeinfo": 272237840,
+        "name_pointer": 269915992
+      }
+    ],
+    "scene": [
+      {
+        "address": 1875384,
+        "page": 151,
+        "mode": 2,
+        "vptr": 272251536,
+        "typeinfo": 272251896,
+        "name_pointer": 269983273,
+        "rtti": "8ViewRoot",
+        "offline_elf_identity": {
+          "module": "viewUnified2.so",
+          "sha256": "f561a1e5fa0d10d55727dd4a10ced97c9613b698a40b489ff9317634485e5129",
+          "rtti": "8ViewRoot",
+          "name_pointer_rva": 6626857,
+          "load_base": 263356416,
+          "vptr_rva": 8895120,
+          "typeinfo_rva": 8895480
+        }
+      },
+      {
+        "address": 1875744,
+        "page": 154,
+        "mode": 1,
+        "vptr": 272258872,
+        "typeinfo": 272258828,
+        "name_pointer": 269988038,
+        "rtti": "16ViewRootSelector",
+        "offline_elf_identity": {
+          "module": "viewUnified2.so",
+          "sha256": "f561a1e5fa0d10d55727dd4a10ced97c9613b698a40b489ff9317634485e5129",
+          "rtti": "16ViewRootSelector",
+          "name_pointer_rva": 6631622,
+          "load_base": 263356416,
+          "vptr_rva": 8902456,
+          "typeinfo_rva": 8902412
+        }
+      },
+      {
+        "address": 1876088,
+        "page": 152,
+        "mode": 1,
+        "vptr": 272253568,
+        "typeinfo": 272253928,
+        "name_pointer": 269984042,
+        "rtti": "15ViewRootPowerSw",
+        "offline_elf_identity": {
+          "module": "viewUnified2.so",
+          "sha256": "f561a1e5fa0d10d55727dd4a10ced97c9613b698a40b489ff9317634485e5129",
+          "rtti": "15ViewRootPowerSw",
+          "name_pointer_rva": 6627626,
+          "load_base": 263356416,
+          "vptr_rva": 8897152,
+          "typeinfo_rva": 8897512
+        }
+      },
+      {
+        "address": 2894616,
+        "page": 190,
+        "mode": 0,
+        "vptr": 272237352,
+        "typeinfo": 272237840,
+        "name_pointer": 269915992,
+        "rtti": "10ViewStlrec",
+        "offline_elf_identity": {
+          "module": "viewUnified2.so",
+          "sha256": "f561a1e5fa0d10d55727dd4a10ced97c9613b698a40b489ff9317634485e5129",
+          "rtti": "10ViewStlrec",
+          "name_pointer_rva": 6559576,
+          "load_base": 263356416,
+          "vptr_rva": 8880936,
+          "typeinfo_rva": 8881424
+        }
+      }
+    ],
+    "detail_diag": [
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      191,
+      191,
+      57,
+      0,
+      0
+    ]
+  },
+  "native": {
+    "step": {
+      "command": "native-status",
+      "source": "native-path-v1-0cd13b3abd74437cbc188c1c9355866a",
+      "run": "/project/output/20261204-063959",
+      "qemu_pid": 3661068,
+      "ack": {
+        "monotonic": 151726.627691781,
+        "command": "native-status",
+        "source": "native-path-v1-0cd13b3abd74437cbc188c1c9355866a"
+      },
+      "frame": "private-run/output/20261204-063959/viewer-0127.png",
+      "native_frame": 616,
+      "image_sha256": "0c06be9643b57ab5c8c34a243207d8aa47fb2ac6972aba7d1edcc655f85aff2e",
+      "fresh_native_presentation": true,
+      "serial_start": 28142010,
+      "serial_end": 28337393
+    },
+    "state": {
+      "tid": 191,
+      "pid": 146,
+      "phase": 3,
+      "error": 0,
+      "verified_stock": 15,
+      "verified_new": 7,
+      "slot_writes": 20,
+      "input_writes": 3,
+      "enabled": 1,
+      "text_writes": 0,
+      "failed_index": 4294967295,
+      "stock_base": [
+        103972864,
+        263356416,
+        649469952,
+        201736192
+      ],
+      "stock_move": 47,
+      "stock_press": 15,
+      "stock_release": 15,
+      "owned_press": 2,
+      "owned_move": 0,
+      "owned_release": 2,
+      "owned_cancel": 0,
+      "refused_stale": 0,
+      "refused_foreign": 0,
+      "capture_active": 0,
+      "owner_tid": 191
+    }
+  },
+  "physical_acceptance": false,
+  "unrelated_menu_fn_long_history_unresolved": true
+}

@@ -1,0 +1,37 @@
+{
+  "status": "PASS_FIRST_REJECTION_IDENTIFIED_NOT_TOUCH_ACCEPTANCE",
+  "pin": {
+    "pid": 2352650,
+    "run": "/project/output/20261204-130112",
+    "archive_sha256": "10dadf1ac6785e6f590efd2849cbaf9b15e871dae42048d91a95a28a9330fc75"
+  },
+  "touch_count": 1,
+  "native_pair": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "probe_words": [
+    1,
+    1,
+    190,
+    320,
+    200,
+    0,
+    7434892,
+    7428664,
+    0
+  ],
+  "first_rejection": "stock_parent(row0) differs from outer MyMenu widget",
+  "actual_parent": "0x71728c",
+  "outer_widget": "0x715a38",
+  "delta": "0x1854",
+  "correct_parent_semantics": "PENDING_PINNED_ORIGINAL_AUDIT",
+  "physical_acceptance": false,
+  "evidence_sha256": {
+    "private-run/native-regression-v2/v48-mymenu-touch/mymenu-probe-add-after-fallback-01b1a3f076c34fb7b6bf228a2ca62bdc.json": "7c1d7b34baf4c613403ce2730c22c138994edc7d17d95500d0768f6ac71ab86e",
+    "private-run/native-regression-v2/v48-mymenu-touch/mymenu-probe-add-after-fallback-01b1a3f076c34fb7b6bf228a2ca62bdc.stdout": "b9b19f2b9151232c28166736a0a95b5be6e64eee387729c1bc5d0dbb8d591e74",
+    "private-run/native-regression-v2/v48-mymenu-touch/mymenu-step-tap-add-raw.json": "568f3465b36531b2eefc6cb23e40d705ad106cd2c2d691c9789025a3f9e76136"
+  }
+}
